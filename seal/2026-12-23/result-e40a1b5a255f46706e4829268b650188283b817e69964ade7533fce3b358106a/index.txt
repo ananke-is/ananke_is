@@ -1,0 +1,6 @@
+seal-v5
+record https://ananke.is/seal/2026-12-23/result-e40a1b5a255f46706e4829268b650188283b817e69964ade7533fce3b358106a/record.txt
+record-sha512 f71b28b19a65426d1534c0f79bf928a861c18a6d10d1499102ff15dcef5d193afb5847a22b6ec32e4d8f81d58358cfe898a8acd3bb4ca93bc1091209834b36fb
+Attribution keys, SHA-256 of the DER SubjectPublicKeyInfo:
+slh-dsa a477e83d7f7d3f79ece2ede9d4285ff2c443b91b497f223f1dbfb3c6db979c39
+ed25519 e7b1cbd8c476285baa0cab5ae59bda7c898348afb5d3e2f805e1bf11eecfa1d9
