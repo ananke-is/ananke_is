@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One comparison at every prime | Ananke</title>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+</head>
+<body>
+<p><a href="../../">Ananke</a></p>
+<main>
+<h1 style="font: inherit; margin: 1em 0">One comparison at every prime</h1>
+<p>For each prime <math><mi>p</mi></math> put <math><mrow><msub><mi>&#x2113;</mi><mi>p</mi></msub><mo>=</mo><mi mathvariant="normal">log</mi><mspace width="0.1667em"></mspace><mi>p</mi></mrow></math>. Take the product of the circles <math><mrow><mi>&#x211D;</mi><mo>/</mo><mo>(</mo><msub><mi>&#x2113;</mi><mi>p</mi></msub><mi>&#x2124;</mi><mo>)</mo></mrow></math> with the product topology. For a point <math><mi>x</mi></math>, represent its coordinate at <math><mi>p</mi></math> by <math><mrow><msub><mi>r</mi><mi>p</mi></msub><mo>(</mo><mi>x</mi><mo>)</mo><mo>&#x2208;</mo><mo>[</mo><mn>0</mn><mo>,</mo><msub><mi>&#x2113;</mi><mi>p</mi></msub><mo>)</mo></mrow></math>. The wait to the next zero is <math><mrow><msub><mi>w</mi><mi>p</mi></msub><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><msub><mi>&#x2113;</mi><mi>p</mi></msub><mo>&#x2212;</mo><msub><mi>r</mi><mi>p</mi></msub><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math>, a full turn if the coordinate is zero. Let <math><mi>X</mi></math> be the subspace where <math><mrow><msub><mi>w</mi><mi>p</mi></msub><mo>(</mo><mi>x</mi><mo>)</mo><mo>&#x2192;</mo><mi mathvariant="normal">&#x221E;</mi></mrow></math> as <math><mrow><mi>p</mi><mo>&#x2192;</mo><mi mathvariant="normal">&#x221E;</mi></mrow></math>.</p>
+<p>Fix <math><mrow><mi>&#x3C4;</mi><mo>&gt;</mo><mn>0</mn></mrow></math> and let <math><mi>T</mi></math> add <math><mi>&#x3C4;</mi></math> on every circle. Count a zero at the end of the step and omit one at its start. The number of crossings on the circle at <math><mi>p</mi></math> is</p>
+<math display="block"><mrow><msub><mi>k</mi><mi>p</mi></msub><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mo>&#x230A;</mo><mfrac><mrow><msub><mi>r</mi><mi>p</mi></msub><mo>(</mo><mi>x</mi><mo>)</mo><mo>+</mo><mi>&#x3C4;</mi></mrow><msub><mi>&#x2113;</mi><mi>p</mi></msub></mfrac><mo>&#x230B;</mo><mo>.</mo></mrow></math>
+<p>Only finitely many counts are positive at each <math><mrow><mi>x</mi><mo>&#x2208;</mo><mi>X</mi></mrow></math>. The map <math><mi>T</mi></math> preserves <math><mi>X</mi></math>.</p>
+<p>Let <math><mrow><mi>Y</mi><mo>&#x2286;</mo><mi>X</mi></mrow></math> have the subspace topology and satisfy <math><mrow><mi>T</mi><mo>(</mo><mi>Y</mi><mo>)</mo><mo>&#x2286;</mo><mi>Y</mi></mrow></math>. Let <math><mi>I</mi></math> be a sheaf of abelian groups on <math><mi>Y</mi></math> with infinite cyclic stalks. Take the inverse image along <math><mrow><mi>T</mi><mo>:</mo><mi>Y</mi><mo>&#x2192;</mo><mi>Y</mi></mrow></math>. Suppose there is a morphism <math><mrow><msup><mi>T</mi><mrow><mo>&#x2212;</mo><mn>1</mn></mrow></msup><mi>I</mi><mo>&#x2192;</mo><mi>I</mi></mrow></math> whose map <math><mrow><msub><mi>I</mi><mrow><mi>T</mi><mi>x</mi></mrow></msub><mo>&#x2192;</mo><msub><mi>I</mi><mi>x</mi></msub></mrow></math> has image of index <math><mrow><msub><mo>&#x220F;</mo><mi>p</mi></msub><msup><mi>p</mi><mrow><msub><mi>k</mi><mi>p</mi></msub><mo>(</mo><mi>x</mi><mo>)</mo></mrow></msup></mrow></math> at every <math><mrow><mi>x</mi><mo>&#x2208;</mo><mi>Y</mi></mrow></math>.</p>
+<p>Then no point of the interior of <math><mi>Y</mi></math> relative to <math><mi>X</mi></math> has a neighbourhood on which <math><mrow><mi>I</mi><msub><mo>&#x2297;</mo><mi>&#x2124;</mi></msub><mi>&#x211A;</mi></mrow></math> is constant.</p>
+<p>For example, from the zero tuple a step of length <math><mrow><mi mathvariant="normal">log</mi><mspace width="0.1667em"></mspace><mn>3</mn></mrow></math> gives index <math><mn>6</mn></math>. In any basic neighbourhood of that tuple, choose an unrestricted prime <math><mrow><mi>q</mi><mo>&gt;</mo><mn>3</mn></mrow></math>. Set its wait to <math><mrow><mi mathvariant="normal">log</mi><mspace width="0.1667em"></mspace><mn>3</mn></mrow></math>. This changes the index to <math><mrow><mn>6</mn><mi>q</mi></mrow></math>.</p>
+<p>The ray on which all coordinates come from one time <math><mrow><mi>s</mi><mo>&#x2265;</mo><mn>0</mn></mrow></math> has empty interior in <math><mi>X</mi></math>. Its coordinates at <math><mn>2</mn></math> and <math><mn>3</mn></math> determine <math><mi>s</mi></math> uniquely, since <math><mrow><mi mathvariant="normal">log</mi><mspace width="0.1667em"></mspace><mn>2</mn><mo>/</mo><mi mathvariant="normal">log</mi><mspace width="0.1667em"></mspace><mn>3</mn></mrow></math> is irrational. Changing any further unrestricted coordinate keeps the tuple in <math><mi>X</mi></math> and takes it off the ray.</p>
+<p><a href="../../seal/2026-12-23/result-47819f9e0d0fd5f1b9abeded0cb415f2d0612109bda52f8058d9ed244912d086/record.txt" aria-label="The seal record, 23 December 2026">Sealed 23 December 2026</a></p>
+</main>
+</body>
+</html>
