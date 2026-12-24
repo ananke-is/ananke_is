@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Questions that survive success | Ananke</title>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+</head>
+<body>
+<p><a href="../../">Ananke</a></p>
+<main>
+<h1 style="font: inherit; margin: 1em 0">Questions that survive success</h1>
+<p>Put a board <math><mi>D</mi></math> of four dots in a hidden uniform order. A question is a nonempty subset of <math><mi>D</mi></math>, and its answer is its first member in that order. A client asks a first question <math><mi>A</mi></math>, receives its answer <math><mi>a</mi></math>, and then asks a second question <math><mi>B</mi></math>, which it may choose using <math><mi>A</mi></math>, <math><mi>a</mi></math> and its own coins. Write <math><mi>b</mi></math> for the second answer.</p>
+<p>A reader imitates this. It gives the first answer, uniform on <math><mi>A</mi></math>. For the second call it keeps <math><mi>D</mi></math>, <math><mi>a</mi></math> and a private record, with at most nine possible records for each <math><mi>D</mi></math> and <math><mi>a</mi></math>; the first question is erased. Each call may use independent fair bits, and preparation may give each dot fair bits. At the second call there are at most <math><mi>r</mi></math> new fair bits on each dot, where <math><mrow><mn>1</mn><mo>&#x2264;</mo><mi>r</mi><mo>&lt;</mo><mi>&#x221E;</mi></mrow></math>. Every operation commutes with renaming the dots. The reader may refuse the second question, and when it answers, <math><mi>b</mi></math> must have its law in the experiment given <math><mi>A</mi></math>, <math><mi>a</mi></math> and <math><mi>B</mi></math>.</p>
+<p>The guarantee is the least probability of a second answer over all <math><mi>A</mi></math>, <math><mi>a</mi></math> and <math><mi>B</mi></math>. There are three requirements on the law of what the client sees when both answers are given:</p>
+<ul>
+<li>(i) for a fixed <math><mi>A</mi></math> and every second question chosen as a function of <math><mi>a</mi></math>, the law of <math><mrow><mo>(</mo><mi>a</mi><mo>,</mo><mi>B</mi><mo>,</mo><mi>b</mi><mo>)</mo></mrow></math> is its law in the experiment;</li>
+<li>(ii) for a fixed <math><mi>A</mi></math> and every random choice of <math><mi>B</mi></math> after <math><mi>a</mi></math>, the law of <math><mrow><mo>(</mo><mi>a</mi><mo>,</mo><mi>B</mi><mo>,</mo><mi>b</mi><mo>)</mo></mrow></math> is its law in the experiment;</li>
+<li>(iii) for random choices of both questions, the law of <math><mrow><mo>(</mo><mi>A</mi><mo>,</mo><mi>a</mi><mo>,</mo><mi>B</mi><mo>,</mo><mi>b</mi><mo>)</mo></mrow></math> is its law in the experiment.</li>
+</ul>
+<p>Put <math><mrow><mi>h</mi><mo>=</mo><msup><mn>2</mn><mrow><mo>&#x2212;</mo><mi>r</mi></mrow></msup></mrow></math>, <math><mrow><mi>m</mi><mo>=</mo><mn>1</mn><mo>&#x2212;</mo><mi>h</mi></mrow></math> and <math><mrow><mi>e</mi><mo>=</mo><mn>1</mn><mo>&#x2212;</mo><msup><mi>h</mi><mn>2</mn></msup></mrow></math>. The best guarantees are <math><mrow><mo>(</mo><mn>3</mn><mi>m</mi><mo>+</mo><mi>e</mi><mo>)</mo><mo>/</mo><mn>4</mn></mrow></math> under (i), <math><mrow><mn>4</mn><mi>m</mi><mi>e</mi><mo>/</mo><mo>(</mo><mn>3</mn><mi>e</mi><mo>+</mo><mi>m</mi><mo>)</mo></mrow></math> under (ii) and <math><mi>m</mi></math> under (iii). With one new bit on each dot they are <math><mrow><mn>9</mn><mo>/</mo><mn>16</mn></mrow></math>, <math><mrow><mn>6</mn><mo>/</mo><mn>11</mn></mrow></math> and <math><mrow><mn>1</mn><mo>/</mo><mn>2</mn></mrow></math>.</p>
+<p>After the first question <math><mrow><mo>{</mo><mi>a</mi><mo>}</mo></mrow></math>, every optimal reader for (i) answers a second question with probability <math><mrow><mo>(</mo><mn>3</mn><mi>m</mi><mo>+</mo><mi>e</mi><mo>)</mo><mo>/</mo><mn>4</mn></mrow></math> when it is a pair of dots other than <math><mi>a</mi></math>, and with probability <math><mi>e</mi></math> when it is the whole board. Every optimal reader for (ii) answers the second question with probability <math><mi>e</mi></math> after the first question <math><mi>D</mi></math>, and with probability <math><mrow><mn>4</mn><mi>m</mi><mi>e</mi><mo>/</mo><mo>(</mo><mn>3</mn><mi>e</mi><mo>+</mo><mi>m</mi><mo>)</mo></mrow></math> after any singleton first question.</p>
+<p>For example, take <math><mrow><mi>r</mi><mo>=</mo><mn>1</mn></mrow></math>. Under (i), ask first for <math><mrow><mo>{</mo><mi>a</mi><mo>}</mo></mrow></math> and then, for the second question, toss a fair coin between a pair of the other dots and <math><mi>D</mi></math>. An optimal reader answers these with probabilities <math><mrow><mn>9</mn><mo>/</mo><mn>16</mn></mrow></math> and <math><mrow><mn>3</mn><mo>/</mo><mn>4</mn></mrow></math>. Among trials with two answers, the pair and the board then come back in proportions <math><mrow><mn>3</mn><mo>:</mo><mn>4</mn></mrow></math>. Under (ii), toss the coin between <math><mi>D</mi></math> and a singleton for the first question and ask for <math><mi>D</mi></math> second. The probabilities <math><mrow><mn>3</mn><mo>/</mo><mn>4</mn></mrow></math> and <math><mrow><mn>6</mn><mo>/</mo><mn>11</mn></mrow></math> give the board and the singleton in proportions <math><mrow><mn>11</mn><mo>:</mo><mn>8</mn></mrow></math>.</p>
+<p><a href="../../seal/2026-12-23/result-e40a1b5a255f46706e4829268b650188283b817e69964ade7533fce3b358106a/record.txt" aria-label="The seal record, 23 December 2026">Sealed 23 December 2026</a></p>
+</main>
+</body>
+</html>
