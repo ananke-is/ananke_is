@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tensor rank through an inverse system | Ananke</title>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+</head>
+<body>
+<nav><p><a href="../../">Ananke</a> | <a href="../../seals/">Seals</a> | <a href="../../results/">Results</a> | <a href="../../problems/">Problems</a></p></nav>
+<main>
+<h1 style="font: inherit; margin: 1em 0">Tensor rank through an inverse system</h1>
+<p>Fix a field <math><mi>K</mi></math>. An inverse system <math><mi>V</mi></math> consists of finite-dimensional <math><mi>K</mi></math>-vector spaces <math><mrow><mi>V</mi><mo>(</mo><mi>n</mi><mo>)</mo></mrow></math> for <math><mrow><mi>n</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mo>&#x2026;</mo></mrow></math> and linear maps <math><mrow><mi>V</mi><mo>(</mo><mi>n</mi><mo>)</mo><mo>&#x2192;</mo><mi>V</mi><mo>(</mo><mi>m</mi><mo>)</mo></mrow></math> for <math><mrow><mi>m</mi><mo>&#x2264;</mo><mi>n</mi></mrow></math>, compatible under composition. The maps need not be onto. A compatible sequence of vectors chooses <math><mrow><mi>x</mi><mo>(</mo><mi>n</mi><mo>)</mo><mo>&#x2208;</mo><mi>V</mi><mo>(</mo><mi>n</mi><mo>)</mo></mrow></math> for every <math><mi>n</mi></math>, each mapped to the earlier ones. For inverse systems <math><mrow><msub><mi>V</mi><mn>1</mn></msub><mo>,</mo><mo>&#x2026;</mo><mo>,</mo><msub><mi>V</mi><mi>d</mi></msub></mrow></math>, tensors <math><mrow><mi>t</mi><mo>(</mo><mi>n</mi><mo>)</mo><mo>&#x2208;</mo><msub><mi>V</mi><mn>1</mn></msub><mo>(</mo><mi>n</mi><mo>)</mo><mo>&#x2297;</mo><mo>&#x22EF;</mo><mo>&#x2297;</mo><msub><mi>V</mi><mi>d</mi></msub><mo>(</mo><mi>n</mi><mo>)</mo></mrow></math> are compatible when the tensor products of the maps carry each <math><mrow><mi>t</mi><mo>(</mo><mi>n</mi><mo>)</mo></mrow></math> to the earlier ones.</p>
+<p>The tensor rank of a tensor is the least <math><mi>r</mi></math> for which it is a sum of <math><mi>r</mi></math> products of vectors. Zero has rank zero, with the empty sum. A sum of that length is a shortest expression. In the <math><mi>i</mi></math>-th factor, the contraction space of a tensor consists of the vectors obtained by applying linear forms to all the other factors. Its dimension is the <math><mi>i</mi></math>-th flattening rank.</p>
+<p>For every <math><mrow><mi>r</mi><mo>&#x2265;</mo><mn>0</mn></mrow></math> there are compatible sequences of vectors <math><msub><mi>x</mi><mrow><mi>j</mi><mo>,</mo><mi>i</mi></mrow></msub></math>, for <math><mrow><mn>1</mn><mo>&#x2264;</mo><mi>j</mi><mo>&#x2264;</mo><mi>r</mi></mrow></math> and <math><mrow><mn>1</mn><mo>&#x2264;</mo><mi>i</mi><mo>&#x2264;</mo><mi>d</mi></mrow></math>, with</p>
+<math display="block"><mrow><mi>t</mi><mo>(</mo><mi>n</mi><mo>)</mo><mo>=</mo><msubsup><mo>&#x2211;</mo><mrow><mi>j</mi><mo>=</mo><mn>1</mn></mrow><mi>r</mi></msubsup><msub><mi>x</mi><mrow><mi>j</mi><mo>,</mo><mn>1</mn></mrow></msub><mo>(</mo><mi>n</mi><mo>)</mo><mo>&#x2297;</mo><mo>&#x22EF;</mo><mo>&#x2297;</mo><msub><mi>x</mi><mrow><mi>j</mi><mo>,</mo><mi>d</mi></mrow></msub><mo>(</mo><mi>n</mi><mo>)</mo><mspace width="1em"></mspace><mtext>for every&#xA0;</mtext><mi>n</mi><mo>,</mo></mrow></math>
+<p>exactly when every <math><mrow><mi>t</mi><mo>(</mo><mi>n</mi><mo>)</mo></mrow></math> has tensor rank at most <math><mi>r</mi></math>. The list is chosen once for all grades, while the rank is bounded at each grade separately. For <math><mrow><mi>r</mi><mo>=</mo><mn>0</mn></mrow></math> both say that every <math><mrow><mi>t</mi><mo>(</mo><mi>n</mi><mo>)</mo></mrow></math> is zero.</p>
+<p>Suppose the flattening ranks are bounded. Then they reach their maxima together at some grade <math><mi>k</mi></math>. From <math><mi>k</mi></math> on, the maps restrict to isomorphisms between the contraction spaces, and the rank is constant. A shortest expression of <math><mrow><mi>t</mi><mo>(</mo><mi>n</mi><mo>)</mo></mrow></math> with <math><mrow><mi>n</mi><mo>&#x2265;</mo><mi>k</mi></mrow></math>, prescribed with its ordered factors, is the value at <math><mi>n</mi></math> of exactly one such list, and that list gives a shortest expression at every grade from <math><mi>k</mi></math> on. Across a single step from a finer grade to a coarser one, every shortest expression below lifts, and lifts once, when each contraction space keeps its dimension.</p>
+<p>Whenever a shortest expression at a coarser grade lifts term by term to a finer one, the lift is unique. In a shortest expression the products of the factors other than the <math><mi>i</mi></math>-th are linearly independent, for each <math><mi>i</mi></math>, and linear forms dual to them recover each finer <math><mi>i</mi></math>-th factor.</p>
+<p>A shortest expression need not lift; the article's Example 4.3 gives one of rank three.</p>
+<p>The field matters. For arrays of nonnegative reals on finite sets, with sums over fibres, the bound persists while a prescribed shortest expression need not lift with nonnegative entries. Over a valuation domain with value group <math><mi>&#x211A;</mi></math> the bound fails.</p>
+<p><a href="../../seal/2026-12-24/result-36976d9d77eea2725538144d7a63eb8cc141a0b415652e0639a3629eb87aaceb/record.txt" aria-label="The seal record, 24 December 2026">Sealed 24 December 2026</a></p>
+<p><a href="../../results/15A/">15A Basic linear algebra</a></p>
+</main>
+</body>
+</html>

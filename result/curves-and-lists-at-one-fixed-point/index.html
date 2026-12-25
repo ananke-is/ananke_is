@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curves and lists at one fixed point | Ananke</title>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+</head>
+<body>
+<nav><p><a href="../../">Ananke</a> | <a href="../../seals/">Seals</a> | <a href="../../results/">Results</a> | <a href="../../problems/">Problems</a></p></nav>
+<main>
+<h1 style="font: inherit; margin: 1em 0">Curves and lists at one fixed point</h1>
+<p>At a point <math><mi>z</mi></math> in the plane, consider functions <math><mi>g</mi><mo>:</mo><msup><mi>&#x211D;</mi><mn>2</mn></msup><mo>&#x2192;</mo><mi>&#x211D;</mi></math> smooth off <math><mi>z</mi></math>, differentiable at <math><mi>z</mi></math>, with differential unbounded in every neighbourhood of <math><mi>z</mi></math>. Require <math><mi>g</mi></math> to be <math><msup><mi>C</mi><mn>1</mn></msup></math> along every line and along every curve obtained as follows. Take any Euclidean unit-speed line on <math><mo>[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>]</mo></math>. Keep its start fixed. At <math><mi>t</mi><mo>=</mo><msup><mn>2</mn><mrow><mo>&#x2212;</mo><mi>i</mi></mrow></msup></math> for integers <math><mi>i</mi><mo>&#x2265;</mo><mn>0</mn></math>, displace it by <math><mi>o</mi><mo>(</mo><mi>t</mi><mo>)</mo></math>, never at two consecutive times. Interpolate the displacements by cubics with zero end slopes.</p>
+<p>A <math><msup><mi>C</mi><mn>1</mn></msup></math> plane curve <math><mi>q</mi></math> on <math><mo>[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>]</mo></math> detects <math><mi>g</mi></math> if <math><msup><mrow><mo>(</mo><mi>g</mi><mo>&#x2218;</mo><mi>q</mi><mo>)</mo></mrow><mo>&#x2032;</mo></msup></math> is discontinuous. Derivatives at the ends are one-sided.</p>
+<p>In each integer row <math><mi>k</mi><mo>&#x2265;</mo><mn>4</mn></math>, a request <math><mi>x</mi></math> specifies one dyadic point <math><mi>x</mi><mo>(</mo><mi>k</mi><mo>)</mo></math> of <math><msup><mrow><mo>[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>]</mo></mrow><mn>2</mn></msup></math>. A response <math><mi>S</mi></math> offers a finite set <math><mi>S</mi><mo>(</mo><mi>k</mi><mo>)</mo></math> of such points. In some order, the distances between successive points in the maximum metric must sum to at most <math><msup><mn>4</mn><mi>k</mi></msup></math>. Both ends are free. Empty lists and singletons cost zero.</p>
+<p><math><mi>S</mi></math> answers <math><mi>x</mi></math> if <math><mi>x</mi><mo>(</mo><mi>k</mi><mo>)</mo><mo>&#x2208;</mo><mi>S</mi><mo>(</mo><mi>k</mi><mo>)</mo></math> for infinitely many <math><mi>k</mi></math>. Let <math><mi>T</mi></math> be the least size of a family of responses such that each request is answered by some member. Let <math><mi>R</mi></math> be the least size of a family of requests with no common response. Different requests may succeed on disjoint sets of rows.</p>
+<p>Fix <math><mi>z</mi></math> and allow all <math><msup><mi>C</mi><mn>1</mn></msup></math> plane curves on <math><mo>[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>]</mo></math>. The least number of curves one must choose in advance so that each function at <math><mi>z</mi></math> has a detector among them is <math><mi>T</mi></math>. The least number of these functions with no common detector is <math><mi>R</mi></math>.</p>
+<p>Functions can be coded by requests so that each response gives one curve detecting every function whose request it answers. There is a second coding <math><mi>x</mi><mo>&#x21A6;</mo><msub><mi>g</mi><mi>x</mi></msub></math> for which each curve <math><mi>q</mi></math> determines one response <math><msub><mi>S</mi><mi>q</mi></msub></math> before <math><mi>x</mi></math> is known. It answers every <math><mi>x</mi></math> for which <math><mi>q</mi></math> detects <math><msub><mi>g</mi><mi>x</mi></msub></math>.</p>
+<p><a href="../../seal/2026-12-24/result-4c7d6a4f99cfaba662bbea710baf97266141f6e8f8766dbd0c1257c582a8dd41/record.txt" aria-label="The seal record, 24 December 2026">Sealed 24 December 2026</a></p>
+<p><a href="../../results/03E/">03E Set theory</a></p>
+</main>
+</body>
+</html>
