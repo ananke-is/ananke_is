@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three linear forms on two tapes | Ananke</title>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+</head>
+<body>
+<nav><p><a href="../../">Ananke</a> | <a href="../../seals/">Seals</a> | <a href="../../results/">Results</a> | <a href="../../problems/">Problems</a></p></nav>
+<main>
+<h1 style="font: inherit; margin: 1em 0">Three linear forms on two tapes</h1>
+<p>For each w = 2^j with integer j &gt;= 3 put N = w-3. There are S(w) &lt;= min(6w^2 - 3, 6300w) slots, each empty or holding a binary word of length N, such that every consistent system of three linear equations in N variables over the two-element field has a solution in an occupied slot.</p>
+<p>One deterministic machine with two work tapes takes w,s in canonical binary least significant bit first and a binary word c on separate sequential read-only inputs. It accepts exactly when w is a power of two at least 8, 1 &lt;= s &lt;= S(w) and slot s holds c. With unit head moves and resets charged by distance, it halts on every input in time O(1 + |w| + |s| + |c|), where bars count input bits.</p>
+<p><a href="../../seal/2026-12-26/result-b93e5ff0739c2c6a850529797ac6155f7fae26b520ee3cc4d32e883baae0c510/record.txt" aria-label="The seal record, 26 December 2026">Sealed 26 December 2026</a></p>
+<p><a href="../../results/68Q/">68Q Theory of computing</a></p>
+</main>
+</body>
+</html>
