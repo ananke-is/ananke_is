@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exact simulation by feedback | Ananke</title>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+nav:has(a[href="../"]) + main > h1:first-child:not(:has(a)) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+main { overflow-wrap: anywhere; }
+math[display="block"] { overflow-x: auto; }
+@media (max-width: 24em) { nav p { text-wrap: balance; line-height: 1.5; } }
+</style>
+</head>
+<body>
+<nav><p><a href="../../">Ananke</a> | <a href="../../seals/">Seals</a> | <a href="../../papers/">Papers</a> | <a href="../../results/">Results</a> | <a href="../../problems/">Problems</a> | <a href="../../authorship/">Authorship</a></p></nav>
+<main>
+<h1 style="font: inherit; margin: 1em 0">Exact simulation by feedback</h1>
+<p>An unknown state fixes the chance of a one at either one third or two thirds. The aim is to generate an ordered sample of independent bits with exactly the right law in either state. At each trial one may choose between two experiments, each with six possible replies. The final decoder may use randomness.</p>
+<p>There is a pair of experiments for which the maximum length in <math><mi>n</mi></math> trials with feedback is <math><mrow><mn>5</mn><mi>n</mi><mo>&#x2212;</mo><mn>2</mn></mrow></math> for every positive <math><mi>n</mi></math>. The choice needs only the sign of the log likelihood ratio, with either choice allowed at a tie.</p>
+<p>Choosing the list of experiments in advance gives a strictly smaller limiting rate, even for a random list known to the decoder. At six trials the two maxima are 28 and 26. At twenty-six trials they are 128 and 124. Both gaps persist as lower bounds from the respective trial counts onward.</p>
+<p><a href="../../seal/2027-01-01/result-a5112925523856c05f7bdee21cbae9b76b7551b43d6947d3f3848c70ccbb53a0/record.txt" aria-label="The seal record, 1 January 2027">Sealed 1 January 2027</a></p>
+<p><a href="../../results/62B/">62B Sufficiency and information</a></p>
+</main>
+</body>
+</html>
