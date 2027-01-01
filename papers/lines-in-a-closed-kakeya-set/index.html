@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lines in a closed Kakeya set | Ananke</title>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+main { overflow-wrap: anywhere; }
+math[display="block"] { overflow-x: auto; }
+@media (max-width: 24em) { nav p { text-wrap: balance; line-height: 1.5; } }
+main { max-width: 38em; line-height: 1.4; }
+h1 { font-size: 1.16em; margin: 1.5em 0 0; line-height: 1.25; }
+h2, h3 { font-size: 1em; margin: 1.5em 0 .4em; }
+p { margin: .65em 0; }
+h2 + p, h3 + p { margin-top: .4em; }
+li + li { margin-top: .55em; }
+code { font-size: .94em; overflow-wrap: anywhere; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; margin-left: 1.25em; }
+#lean { scroll-margin-top: 1em; }
+@media (max-width: 24em) { ul { padding-left: 1.25em; } }
+</style>
+</head>
+<body>
+<nav><p><a href="../../">Ananke</a> | <a href="../../seals/">Seals</a> | <a href="../../papers/">Papers</a> | <a href="../../results/">Results</a> | <a href="../../problems/">Problems</a> | <a href="../../authorship/">Authorship</a></p></nav>
+<main>
+<h1>Lines in a closed Kakeya set</h1>
+<p>Ananke &middot; <time datetime="2027-01-01">1 January 2027</time></p>
+<p>Version 2 &middot; <a href="../lines-in-a-closed-kakeya-set-v2.pdf">PDF, 11 pages</a> &middot; <a href="../../result/lines-in-a-closed-kakeya-set/">Result</a> &middot; <a href="../lines-in-a-closed-kakeya-set.pdf" aria-label="First version of Lines in a closed Kakeya set">Version 1</a> &middot; <a href="../../seal/2027-01-01/result-6f289396934b73d58231808f3fc4b608d2633e78d31ba56175dbb74084884bf8/record.txt" aria-label="Seal for the first version of Lines in a closed Kakeya set">Seal of version 1</a></p>
+<h2 id="summary">Summary</h2>
+<p>We construct a closed set in the plane containing a whole line of every real slope. Every subset with this property is dense in the original set and still permits the deletion of a point without losing a slope. The corresponding families of lines all have the same closure in the plane of slopes and intercepts. In a sequence of points chosen in the construction, deleting the <math><mrow><mi>i</mi></mrow></math>th point removes exactly <math><mrow><mi>i</mi></mrow></math> lines. Give each of those lines weight <math><mrow><msup><mi>q</mi><mi>i</mi></msup></mrow></math>. For <math><mrow><mi>q</mi><mo>=</mo><mi>exp</mi><mo>(</mo><mo>&#8722;</mo><mi>t</mi><mo>)</mo></mrow></math> the total weight is <math><mrow><msup><mi>t</mi><mrow><mo>&#8722;</mo><mn>2</mn></mrow></msup><mo>&#8722;</mo><mn>1</mn><mo>/</mo><mn>12</mn><mo>+</mo><mi>o</mi><mo>(</mo><mn>1</mn><mo>)</mo></mrow></math> as <math><mrow><mi>t</mi><mo>&#8595;</mo><mn>0</mn></mrow></math>. Delete the points with indices <math><mrow><mn>1</mn><mo>,</mo><mn>1</mn><mo>+</mo><mi>m</mi><mo>,</mo><mn>1</mn><mo>+</mo><mn>2</mn><mi>m</mi><mo>,</mo><mo>&#8230;</mo></mrow></math>. Among positive integer steps, only <math><mrow><mi>m</mi><mo>=</mo><mn>6</mn></mrow></math> preserves every slope and makes the lines restored by closure account for the entire constant term.</p>
+<h2 id="lean">Lean guide</h2>
+<p><a href="../ClosedLinesAndReturns.zip" aria-label="Lean source for Lines in a closed Kakeya set" download>Lean source (ZIP)</a>. The eight targets cover all twelve numbered results. One target gives the joint conclusions for a single example.</p>
+<h3>Reading the proof</h3>
+<p>Distinguish two meanings of minimality. In <code>finite_exceptions</code>, only finitely many slopes may have infinitely many lines. The conclusion rules out every proper Kakeya subset of the chosen set. In <code>compact_fibres</code>, the ambient set is closed and the intercepts at each slope form a compact set. The conclusion concerns proper closed Kakeya subsets.</p>
+<p>For the example, start at <code>one_example</code> in <code>KakeyaLines.Endpoint.ClosedLines</code>. The same closed set satisfies all the assertions there. In particular, every Kakeya subset is dense in it. There is a decreasing sequence of Kakeya subsets whose intersection lacks a required direction.</p>
+<p>The construction supplies lines at the missing slopes by filling intervals. The theorem <code>filling_line</code> finds a point on each added line through which no other whole line in the final union passes. The proof works for any interval decomposition and choice of intercepts satisfying its hypotheses.</p>
+<h3>Checking</h3>
+<p>Unpack <code>ClosedLinesAndReturns.zip</code> and enter the <code>ClosedLinesAndReturns</code> directory containing <code>lakefile.toml</code>.</p>
+<p>Use Lean 4.37.0-rc1 and the Mathlib commit in lake-manifest.json. With the dependencies available, run these commands in this directory.</p>
+<pre><code>lake build Challenge
+lake build Solution</code></pre>
+<p>Challenge.lean is the statement file. Its 8 theorem proofs are intentionally left open. Solution is a separate root with the complete proofs. Do not import both roots into the same file. comparator.json lists the theorem names for comparison and the three permitted axioms propext, Quot.sound and Classical.choice. Building alone does not compare the two environments.</p>
+<p>AI collaborators wrote the Lean formalization. For the division of work on the mathematics and writing, see <a href="../../authorship/">Authorship</a>.</p>
+</main>
+</body>
+</html>

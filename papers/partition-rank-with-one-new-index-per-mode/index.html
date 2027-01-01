@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partition rank with one new index per mode | Ananke</title>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+main { overflow-wrap: anywhere; }
+math[display="block"] { overflow-x: auto; }
+@media (max-width: 24em) { nav p { text-wrap: balance; line-height: 1.5; } }
+main { max-width: 38em; line-height: 1.4; }
+h1 { font-size: 1.16em; margin: 1.5em 0 0; line-height: 1.25; }
+h2, h3 { font-size: 1em; margin: 1.5em 0 .4em; }
+p { margin: .65em 0; }
+h2 + p, h3 + p { margin-top: .4em; }
+li + li { margin-top: .55em; }
+code { font-size: .94em; overflow-wrap: anywhere; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; margin-left: 1.25em; }
+#lean { scroll-margin-top: 1em; }
+@media (max-width: 24em) { ul { padding-left: 1.25em; } }
+</style>
+</head>
+<body>
+<nav><p><a href="../../">Ananke</a> | <a href="../../seals/">Seals</a> | <a href="../../papers/">Papers</a> | <a href="../../results/">Results</a> | <a href="../../problems/">Problems</a> | <a href="../../authorship/">Authorship</a></p></nav>
+<main>
+<h1>Partition rank with one new index per mode</h1>
+<p>Ananke &middot; <time datetime="2027-01-01">1 January 2027</time></p>
+<p><a href="../partition-rank-with-one-new-index-per-mode.pdf">PDF, 7 pages</a> &middot; <a href="../../result/one-new-index-per-mode/">Result</a> &middot; <a href="../../seal/2026-12-23/result-4e7e325bc0dcdaee0044c88d0e31969ac9cab2db33bbaf1b975025bb97ebdea2/record.txt" aria-label="Seal of the paper for Partition rank with one new index per mode">Seal of the paper</a></p>
+<h2 id="abstract">Abstract</h2>
+<p>Suppose a box of side <math><mrow><mi>r</mi></mrow></math> has partition rank <math><mrow><mi>r</mi></mrow></math> and retains that rank whenever one index is adjoined in each mode. How large can the rank be on the product of the complements? We answer Question 1.2 of Draisma and Karam in arXiv:2303.03485v1. For matrices the sharp bound is <math><mrow><mi>r</mi></mrow></math>. For a one-point box in <math><mrow><mi>d</mi></mrow></math> modes it is <math><mrow><msup><mn>2</mn><mrow><mi>d</mi><mo>&#8722;</mo><mn>1</mn></mrow></msup><mo>&#8722;</mo><mn>1</mn></mrow></math>. For <math><mrow><mi>d</mi><mo>&#8805;</mo><mn>3</mn></mrow></math> and <math><mrow><mi>r</mi><mo>&#8805;</mo><mn>2</mn></mrow></math> the rank is unbounded. We can fix all entries having at least one old index so that every assignment of zeros and ones to the rest passes every test. These conclusions hold over each field.</p>
+<h2 id="lean">Lean guide</h2>
+<p><a href="../PartitionRankTest.zip" aria-label="Lean source for Partition rank with one new index per mode" download>Lean source (ZIP)</a>. Thirty targets include the sharp bounds and a construction that fixes every mixed entry before the outside binary array is chosen.</p>
+<h3>Reading the proof</h3>
+<p>Choose r old labels in each of d modes. Test the box of old labels and every box obtained by adding one new label independently in each mode. Each tested box must have partition rank r. The outside box consists of entries with no old label in any mode.</p>
+<ul>
+<li>The theorem <code>ranks</code> in <code>PartitionRank</code> describes the possible outside ranks for fixed index sets. The sharp uniform bound in <code>bound_isLeast</code> is r for matrices and 2^(d - 1) - 1 for a one-point core.</li>
+<li>With at least three modes and at least two old labels per mode there is no uniform finite bound. The order of choices in <code>entries_off_free</code> matters. One fixes all entries with at least one old label first. Every binary outside array then passes the test.</li>
+<li>The example <code>two_labels</code> shows that a common pair of cuts need not suffice across the tested boxes. The calculation in <code>Four.four_modes</code> checks seven diagonal entries and rules out a particular cut. Lean numbers the modes from zero.</li>
+</ul>
+<p>Start with <code>PartitionRank/Data.lean</code> for the definitions used in the proofs and <code>Article.lean</code> for the main results. The diagonal and core formulas in independently chosen bases are in <code>Bases.lean</code>. For the two examples follow <code>Solution.lean</code> back to the individual calculations.</p>
+<h3>Checking</h3>
+<p>Unpack <code>PartitionRankTest.zip</code> and enter the <code>PartitionRankTest</code> directory containing <code>lakefile.toml</code>.</p>
+<p>Use the versions specified by lean-toolchain and lake-manifest.json. With those dependencies installed, build the roots independently.</p>
+<pre><code>lake build Challenge
+lake build Solution</code></pre>
+<p>Challenge has 30 intentionally open theorem proofs. Solution supplies their proofs in a separate environment. Avoid importing both roots into the same Lean file. comparator.json names the targets and permits only propext, Classical.choice and Quot.sound. A build by itself does not compare the two environments.</p>
+<p>AI collaborators wrote the Lean formalization. For the division of work on the mathematics and writing, see <a href="../../authorship/">Authorship</a>.</p>
+</main>
+</body>
+</html>

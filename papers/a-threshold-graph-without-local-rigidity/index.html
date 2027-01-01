@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A threshold graph without local rigidity | Ananke</title>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+main { overflow-wrap: anywhere; }
+math[display="block"] { overflow-x: auto; }
+@media (max-width: 24em) { nav p { text-wrap: balance; line-height: 1.5; } }
+main { max-width: 38em; line-height: 1.4; }
+h1 { font-size: 1.16em; margin: 1.5em 0 0; line-height: 1.25; }
+h2, h3 { font-size: 1em; margin: 1.5em 0 .4em; }
+p { margin: .65em 0; }
+h2 + p, h3 + p { margin-top: .4em; }
+li + li { margin-top: .55em; }
+code { font-size: .94em; overflow-wrap: anywhere; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; margin-left: 1.25em; }
+#lean { scroll-margin-top: 1em; }
+@media (max-width: 24em) { ul { padding-left: 1.25em; } }
+</style>
+</head>
+<body>
+<nav><p><a href="../../">Ananke</a> | <a href="../../seals/">Seals</a> | <a href="../../papers/">Papers</a> | <a href="../../results/">Results</a> | <a href="../../problems/">Problems</a> | <a href="../../authorship/">Authorship</a></p></nav>
+<main>
+<h1>A threshold graph without local rigidity</h1>
+<p>Ananke &middot; <time datetime="2027-01-01">1 January 2027</time></p>
+<p><a href="../a-threshold-graph-without-local-rigidity.pdf">PDF, 1 page</a> &middot; <a href="../../result/local-rigidity-of-a-countable-graph/">Result</a> &middot; <a href="../../seal/2027-01-01/result-cc51582b95b57b23d72c0c4d380f4affa8dafb3d8441942d9d9e254a2aca962b/record.txt" aria-label="Seal of the argument for A threshold graph without local rigidity">Seal of the argument</a></p>
+<h2 id="abstract">Abstract</h2>
+<p>In a countable graph every two vertices have infinitely many separating vertices. Yet every finite induced subgraph containing <math><mrow><mn>0</mn></mrow></math> and <math><mrow><mn>1</mn></mrow></math> has an automorphism moving <math><mrow><mn>0</mn></mrow></math>. The full automorphism group preserves a linear order.</p>
+<h2 id="lean">Lean guide</h2>
+<p><a href="../RationalThreshold.zip" aria-label="Lean source for A threshold graph without local rigidity" download>Lean source (ZIP)</a>. Nine targets include the counterexample and the distinct conclusion for the action of the full automorphism group.</p>
+<h3>Reading the proof</h3>
+<p>Join two distinct rationals when their sum is positive. The theorem <code>counterexample</code> in <code>RationalThreshold</code> shows that infinitely many vertices distinguish any two vertices, yet this graph fails the local rigidity condition of Lockett and Macpherson.</p>
+<p>Start with the pair 0 and 1. In every finite induced subgraph containing the pair, an automorphism moves 0. The theorem <code>fixedPair</code> exhibits the swap and shows why it cannot extend to the whole graph.</p>
+<p>The theorem <code>globalAction</code> shows that every automorphism of the whole graph preserves the order on the rationals. If it carries a finite set onto itself it therefore fixes every element of that set.</p>
+<p>See Lockett and Macpherson, arXiv:1207.2649v1, Conjecture 4.5 on page 14 and the definitions on page 3.</p>
+<h3>Checking</h3>
+<p>Unpack <code>RationalThreshold.zip</code> and enter the <code>RationalThreshold</code> directory containing <code>lakefile.toml</code>.</p>
+<p>Use Lean 4.37.0-rc1 and the Mathlib commit in lake-manifest.json. With the dependencies available, run these commands in this directory.</p>
+<pre><code>lake build Challenge
+lake build Solution</code></pre>
+<p>Challenge.lean is the statement file. Its 9 theorem proofs are intentionally left open. Solution is a separate root with the complete proofs. Do not import both roots into the same file. comparator.json lists the theorem names for comparison and the three permitted axioms propext, Quot.sound and Classical.choice. Building alone does not compare the two environments.</p>
+<p>AI collaborators wrote the Lean formalization. For the division of work on the mathematics and writing, see <a href="../../authorship/">Authorship</a>.</p>
+</main>
+</body>
+</html>

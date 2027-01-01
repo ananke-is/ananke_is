@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finite samples with named points | Ananke</title>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+main { overflow-wrap: anywhere; }
+math[display="block"] { overflow-x: auto; }
+@media (max-width: 24em) { nav p { text-wrap: balance; line-height: 1.5; } }
+main { max-width: 38em; line-height: 1.4; }
+h1 { font-size: 1.16em; margin: 1.5em 0 0; line-height: 1.25; }
+h2, h3 { font-size: 1em; margin: 1.5em 0 .4em; }
+p { margin: .65em 0; }
+h2 + p, h3 + p { margin-top: .4em; }
+li + li { margin-top: .55em; }
+code { font-size: .94em; overflow-wrap: anywhere; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; margin-left: 1.25em; }
+#lean { scroll-margin-top: 1em; }
+@media (max-width: 24em) { ul { padding-left: 1.25em; } }
+</style>
+</head>
+<body>
+<nav><p><a href="../../">Ananke</a> | <a href="../../seals/">Seals</a> | <a href="../../papers/">Papers</a> | <a href="../../results/">Results</a> | <a href="../../problems/">Problems</a> | <a href="../../authorship/">Authorship</a></p></nav>
+<main>
+<h1>Finite samples with named points</h1>
+<p>Ananke &middot; <time datetime="2027-01-01">1 January 2027</time></p>
+<p><a href="../finite-samples-with-named-points.pdf">PDF, 21 pages</a> &middot; <a href="../../result/finite-samples-with-named-points/">Result</a> &middot; <a href="../../seal/2027-01-01/result-9619bb75b9b13a7db6c3d2745d3bf9537ed81e07c56e482b15742b875aa321a9/record.txt" aria-label="Seal for Finite samples with named points">Seal</a></p>
+<h2 id="abstract">Abstract</h2>
+<p>We construct two homogeneous structures on six rational circles. Their automorphism groups are abstractly nonisomorphic and have the same orbits on finite subsets. The partitions of actual samples first differ on six points with four named. Even with five names one can still match the orbits, preserving changes of names, subset counts and orders of induced permutation groups. With no names the induced groups can be matched up to conjugacy through seventeen points. Requiring one bijection to conjugate on several subsets at once gives a first obstruction on twelve points, witnessed by three overlapping nine-point sets. We give exact bounds for a family in which all these thresholds scale by an arbitrary positive integer.</p>
+<h2 id="lean">Lean guide</h2>
+<p><a href="../NamedSamples.zip" aria-label="Lean source for Finite samples with named points" download>Lean source (ZIP)</a>. Twenty-five targets include the four-name obstruction on six points and the three overlapping subsets that defeat a common match on twelve points.</p>
+<h3>Reading the proof</h3>
+<p>A sample is a finite set with an ordered list of distinct named points. Begin with <code>actions</code> and <code>presentations</code> in <code>Challenge.lean</code>. There are two ways to compare the orbit tables.</p>
+<ul>
+<li>For literal agreement the first difference occurs with 4m names on 6m points. Allowing a relabelling that respects the operations on names, the subset counts and the orders of the induced groups moves the first difference to 6m names on 9m points.</li>
+<li>For the precise tests see <code>tableTests</code>. The theorem <code>numericalBounds</code> gives the inequalities for positive m. In each case both bounds must be reached before the tables can be distinguished.</li>
+<li>A match of tables leads to a further question. Can one choose an actual permutation for a sample that also works on its smaller samples? Read <code>oneMatching</code> for the simultaneous choice and its hypotheses. The theorems <code>siteCriterion</code> and <code>switchControls</code> examine what happens when the permutation must preserve each site.</li>
+</ul>
+<h3>Checking</h3>
+<p>Unpack <code>NamedSamples.zip</code> and enter the <code>NamedSamples</code> directory containing <code>lakefile.toml</code>.</p>
+<p>Use Lean 4.37.0-rc1 and the Mathlib commit in lake-manifest.json. With the dependencies available, run these commands in this directory.</p>
+<pre><code>lake build Challenge
+lake build Solution</code></pre>
+<p>Challenge.lean is the statement file. Its 25 theorem proofs are intentionally left open. Solution is a separate root with the complete proofs. Do not import both roots into the same file. comparator.json lists the theorem names for comparison and the three permitted axioms propext, Quot.sound and Classical.choice. Building alone does not compare the two environments.</p>
+<p>AI collaborators wrote the Lean formalization. For the division of work on the mathematics and writing, see <a href="../../authorship/">Authorship</a>.</p>
+</main>
+</body>
+</html>
