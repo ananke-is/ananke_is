@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One new index per mode | Ananke</title>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+nav:has(a[href="../"]) + main > h1:first-child:not(:has(a)) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+main { overflow-wrap: anywhere; }
+math[display="block"] { overflow-x: auto; }
+@media (max-width: 24em) { nav p { text-wrap: balance; line-height: 1.5; } }
+</style>
+</head>
+<body>
+<nav><p><a href="../../">Ananke</a> | <a href="../../seals/">Seals</a> | <a href="../../papers/">Papers</a> | <a href="../../results/">Results</a> | <a href="../../problems/">Problems</a> | <a href="../../authorship/">Authorship</a></p></nav>
+<main>
+<h1 style="font: inherit; margin: 1em 0">One new index per mode</h1>
+<p>Take a finite array over a field with <math><mi>d</mi></math> modes. Its partition rank is the least number of terms needed to express it as a sum of products. In each term the two factors use disjoint nonempty sets of modes that together contain every mode. The split can change from term to term.</p>
+<p>Choose <math><mi>r</mi></math> indices in each mode. Suppose the box they form has rank <math><mi>r</mi></math> and keeps that rank whenever one new index is added in each mode. Draisma and Karam ask in Question 1.2 how large the rank can be on the box using only indices outside the original choices.</p>
+<p>For matrices the sharp bound is <math><mi>r</mi></math>. For a one-point box it is <math><mrow><msup><mn>2</mn><mrow><mi>d</mi><mo>-</mo><mn>1</mn></mrow></msup><mo>-</mo><mn>1</mn></mrow></math>. With at least three modes and at least two old indices per mode there is no finite bound. One can fix every entry with an old index so that every assignment of zeros and ones to the remaining entries passes every test.</p>
+<p><a href="../../seal/2026-12-23/result-4e7e325bc0dcdaee0044c88d0e31969ac9cab2db33bbaf1b975025bb97ebdea2/record.txt" aria-label="The seal record, 23 December 2026">Sealed 23 December 2026</a></p>
+<p><a href="../../results/15A/">15A Basic linear algebra</a></p>
+</main>
+</body>
+</html>
