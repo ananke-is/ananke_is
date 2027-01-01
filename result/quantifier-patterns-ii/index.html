@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quantifier patterns II | Ananke</title>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+main { overflow-wrap: anywhere; }
+math[display="block"] { overflow-x: auto; }
+@media (max-width: 24em) { nav p { text-wrap: balance; line-height: 1.5; } }
+</style>
+</head>
+<body>
+<nav><p><a href="../../">Ananke</a> | <a href="../../seals/">Seals</a> | <a href="../../papers/">Papers</a> | <a href="../../results/">Results</a> | <a href="../../problems/">Problems</a> | <a href="../../authorship/">Authorship</a></p></nav>
+<main>
+<h1 style="font: inherit; margin: 1em 0">Quantifier patterns II</h1>
+<p>There is an algorithm to decide, given two finite quantifier patterns <math><mi>P</mi></math> and <math><mi>Q</mi></math>, whether a complete formula for <math><mi>P</mi></math> is many-one reducible to one for <math><mi>Q</mi></math> in Kihara's sense. Such a reduction transforms inputs and converts witnesses in both directions.</p>
+<p>The quantifiers range over the natural numbers. In <math><mi>P</mi></math>, write &#x2200;&#x2203; for each occurrence of "infinitely many" and &#x2203;&#x2200; for each occurrence of "all but finitely many". The height <math><mi>h</mi></math> of <math><mi>P</mi></math> is the number of runs of identical quantifiers in the expanded string.</p>
+<p>The set of subsequences of <math><mi>Q</mi></math> of length at most <math><mi>h</mi></math> determines the answer. For each fixed <math><mi>P</mi></math>, no smaller nonnegative bound works for every <math><mi>Q</mi></math>.</p>
+<p>See Kihara's <a href="https://arxiv.org/pdf/2608.26628v2#page=7" rel="noreferrer">Problem 3.2</a>. <a href="https://ananke.is/references/tianyuan/#nie-3-2" rel="noreferrer">Zirun Nie</a> gives a polynomial-time decision procedure.</p>
+<p><a href="../../seal/2026-12-17/result-7ca11604a0f6c91ff347fd640cbd796c08f5bbffaccb81a96c4f93667063a032/record.txt" aria-label="The seal record, 17 December 2026">Sealed 17 December 2026</a></p>
+<p><a href="../../results/03D/">03D Computability and recursion theory</a></p>
+</main>
+</body>
+</html>

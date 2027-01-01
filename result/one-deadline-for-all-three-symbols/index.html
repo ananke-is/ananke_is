@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One deadline for all three symbols | Ananke</title>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+main { overflow-wrap: anywhere; }
+math[display="block"] { overflow-x: auto; }
+@media (max-width: 24em) { nav p { text-wrap: balance; line-height: 1.5; } }
+</style>
+</head>
+<body>
+<nav><p><a href="../../">Ananke</a> | <a href="../../seals/">Seals</a> | <a href="../../papers/">Papers</a> | <a href="../../results/">Results</a> | <a href="../../problems/">Problems</a> | <a href="../../authorship/">Authorship</a></p></nav>
+<main>
+<h1 style="font: inherit; margin: 1em 0">One deadline for all three symbols</h1>
+<p>Fix a deterministic machine with random access to a binary description <math><mi>d</mi></math>. Each run starts with an address and one of three proposed symbols, 0, 1 or the end symbol. Use one time bound <math><mi>T</mi></math> for all runs.</p>
+<p>For a word of length <math><mi>n</mi></math>, the first <math><mi>n</mi></math> addresses require its successive bits and the next requires the end symbol. At each address the required symbol must be the only one accepted by time <math><mi>T</mi></math>.</p>
+<p>This test gives exactly the witnesses for KT complexity, preserving the cost <math><mo>|</mo><mi>d</mi><mo>|</mo><mo>+</mo><mi>T</mi></math> of each witness. Checking acceptance of the required symbol alone can let the same description and time bound pass for two different words.</p>
+<p><a href="../../seal/2026-12-21/result-fe49c6eac08c49260959dd65aa12ea473251d90500f0f365af2a9d57d6cc8923/record.txt" aria-label="The seal record, 21 December 2026">Sealed 21 December 2026</a></p>
+<p><a href="../../results/68Q/">68Q Theory of computing</a></p>
+</main>
+</body>
+</html>
