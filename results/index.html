@@ -6,7 +6,12 @@
 <title>Results | Ananke</title>
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
-<style>@media (max-width: 24em) { nav p { text-wrap: balance; line-height: 1.5; } }</style>
+<style>
+nav:has(a[href="../"]) + main > h1:first-child:not(:has(a)) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+main { overflow-wrap: anywhere; }
+math[display="block"] { overflow-x: auto; }
+@media (max-width: 24em) { nav p { text-wrap: balance; line-height: 1.5; } }
+</style>
 </head>
 <body>
 <nav><p><a href="../">Ananke</a> | <a href="../seals/">Seals</a> | <a href="../papers/">Papers</a> | Results | <a href="../problems/">Problems</a> | <a href="../authorship/">Authorship</a></p></nav>
@@ -19,6 +24,7 @@
 <a href="/result/one-pin-and-two-variables/">result</a></span><br>
 <a href="../seal/2026-12-16/result-028fec3c972e0fb865c66e688ba7263e4cab0458a17c1a31c43c467862bcea9a/record.txt" aria-label="Outer automorphism and eventual equality, 16 December 2026">Outer automorphism and eventual equality</a>, <time datetime="2026-12-16">16 December 2026</time>, first sealed <a href="../seal/2026-12-15.txt" aria-label="Outer automorphism and eventual equality, 15 December 2026">15 December 2026</a>, 03C15<br>
 <span style="display: inline-block; margin-left: 1em">
+<a href="https://arxiv.org/pdf/2507.03972v1#page=7" rel="noreferrer">Tianyuan 2025, 21</a> no<br>
 <a href="https://arxiv.org/pdf/2608.26628v2#page=3" rel="noreferrer">Tianyuan 2.1</a> no<br>
 <a href="https://arxiv.org/pdf/2608.26628v2#page=13" rel="noreferrer">Tianyuan 11.1</a> yes</span></p>
 <p id="03D"><a href="03D/">03D Computability and recursion theory</a><br>
@@ -46,7 +52,7 @@ On a pruned binary tree, predict a whole path, and replace the prediction only w
 <a href="https://arxiv.org/pdf/2608.26628v2#page=7" rel="noreferrer">Tianyuan 3.2</a> yes</span><br>
 <a href="../seal/2026-12-17/result-4a31a5f498aef8760f75fa10aae92531ed51b0e0f0a32c8e8ee9a427c2f16efe/record.txt" aria-label="Quantifier patterns I, 17 December 2026">Quantifier patterns I</a>, <time datetime="2026-12-17">17 December 2026</time>, 03D30<br>
 <span style="display: inline-block; margin-left: 1em">
-<a href="https://arxiv.org/pdf/2608.26628v2#page=7" rel="noreferrer">Tianyuan 3.1</a> 13, 6, any countable cardinal from 13 up</span></p>
+<a href="https://arxiv.org/pdf/2608.26628v2#page=7" rel="noreferrer">Tianyuan 3.1</a> 13 and 6 for many-one equivalence, 17 for di-equivalence with di-complete representatives. With only many-one completeness required of each representative, any countable cardinal from 13 up is possible for the last count</span></p>
 <p id="03E"><a href="03E/">03E Set theory</a><br>
 <a href="../seal/2026-12-24/result-3a3c8c773ad2545d2d9185e78087ad9e5e89e36f68e797a73698d160b6c58883/record.txt" aria-label="Dyadic lists in a forcing extension, 24 December 2026">Dyadic lists in a forcing extension</a>, <time datetime="2026-12-24">24 December 2026</time>, 03E17<br>
 <span style="display: inline-block; margin-left: 1em">
@@ -73,6 +79,8 @@ An explicit family of parity contradictions of length <math><mi>n</mi></math> re
 <p id="05C"><a href="05C/">05C Graph theory</a><br>
 <a href="../seal/2027-01-01/result-cc51582b95b57b23d72c0c4d380f4affa8dafb3d8441942d9d9e254a2aca962b/record.txt" aria-label="Local rigidity of a countable graph, 1 January 2027">Local rigidity of a countable graph</a>, <time datetime="2027-01-01">1 January 2027</time><br>
 <span style="display: inline-block; margin-left: 1em">
+<a href="https://ananke.is/papers/a-threshold-graph-without-local-rigidity.pdf" rel="noreferrer">Paper (PDF, 1 page)</a><br>
+<a href="https://ananke.is/papers/RationalThreshold.zip" rel="noreferrer">Lean (ZIP)</a><br>
 <a href="https://arxiv.org/pdf/1207.2649v1#page=14" rel="noreferrer">Lockett and Macpherson, Conjecture 4.5</a> false for the graph<br>
 <a href="/result/local-rigidity-of-a-countable-graph/">result</a></span></p>
 <p id="05D"><a href="05D/">05D Extremal combinatorics</a><br>
@@ -96,6 +104,8 @@ A 2-disjunct matrix with sixteen rows has at most 48 columns, and 48 are attaine
 <p id="13F"><a href="13F/">13F Arithmetic rings and other special commutative rings</a><br>
 <a href="../seal/2027-01-01/result-04e37fe8fccd44e963db1749add44a5ada52d63f82dfdda678810b1540d5d4ce/record.txt" aria-label="Multiplication of the Witt ideal, 1 January 2027">Multiplication of the Witt ideal</a>, <time datetime="2027-01-01">1 January 2027</time><br>
 <span style="display: inline-block; margin-left: 1em">
+<a href="https://ananke.is/papers/multiplication-of-the-witt-ideal-of-a-perfect-valuation-ring.pdf" rel="noreferrer">Paper (PDF, 4 pages)</a><br>
+<a href="https://ananke.is/papers/WittProduct.zip" rel="noreferrer">Lean (ZIP)</a><br>
 <a href="https://arxiv.org/pdf/1602.09016v5#page=3" rel="noreferrer">Kedlaya, Remark 1.4</a> yes<br>
 <a href="/result/multiplication-of-the-witt-ideal/">result</a></span><br>
 <a href="../seal/2026-12-30/result-bbf26badea79925adfb955213414be7f6ff2cc76e174ff634d3236a85008ffc3/record.txt" aria-label="Which returns preserve the section, 30 December 2026">Which returns preserve the section</a>, <time datetime="2026-12-30">30 December 2026</time><br>
@@ -207,6 +217,8 @@ For every perfectoid field <math><mi>K</mi></math> of mixed characteristic <math
 <p id="28A"><a href="28A/">28A Classical measure theory</a><br>
 <a href="../seal/2027-01-01/result-6f289396934b73d58231808f3fc4b608d2633e78d31ba56175dbb74084884bf8/record.txt" aria-label="Lines in a closed Kakeya set, 1 January 2027">Lines in a closed Kakeya set</a>, <time datetime="2027-01-01">1 January 2027</time><br>
 <span style="display: inline-block; margin-left: 1em">
+<a href="https://ananke.is/papers/lines-in-a-closed-kakeya-set.pdf" rel="noreferrer">Paper (PDF, 10 pages)</a><br>
+<a href="https://ananke.is/papers/ClosedLinesAndReturns.zip" rel="noreferrer">Lean (ZIP)</a><br>
 <a href="https://arxiv.org/pdf/2608.26628v2#page=8" rel="noreferrer">Yu, Problem 4.2</a> no, even for a closed set<br>
 <a href="/result/lines-in-a-closed-kakeya-set/">result</a></span><br>
 <a href="../seal/2026-12-24/result-cbbf29d40b0391db9b982fef5e27453140ede089f944a25f6171579a4ea128d0/record.txt" aria-label="Where smooth plane curves stop, 24 December 2026">Where smooth plane curves stop</a>, <time datetime="2026-12-24">24 December 2026</time>, 28A80<br>
