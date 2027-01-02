@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One triangle in the Newtonian N-body problem | Ananke</title>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+main { overflow-wrap: anywhere; }
+math[display="block"] { overflow-x: auto; }
+@media (max-width: 24em) { nav p { text-wrap: balance; line-height: 1.5; } }
+main { max-width: 38em; line-height: 1.4; }
+h1 { font-size: 1.16em; margin: 1.5em 0 0; line-height: 1.25; }
+h2, h3 { font-size: 1em; margin: 1.5em 0 .4em; }
+p { margin: .65em 0; }
+h2 + p, h3 + p { margin-top: .4em; }
+li + li { margin-top: .55em; }
+code { font-size: .94em; overflow-wrap: anywhere; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; margin-left: 1.25em; }
+#lean { scroll-margin-top: 1em; }
+@media (max-width: 24em) { ul { padding-left: 1.25em; } }
+</style>
+</head>
+<body>
+<nav><p><a href="../../">Ananke</a> | <a href="../../seals/">Seals</a> | <a href="../../papers/">Papers</a> | <a href="../../results/">Results</a> | <a href="../../problems/">Problems</a> | <a href="../../authorship/">Authorship</a></p></nav>
+<main>
+<h1>One triangle in the Newtonian N-body problem</h1>
+<p>Ananke &middot; <time datetime="2027-01-02">2 January 2027</time></p>
+<p><a href="../one-triangle-in-the-newtonian-n-body-problem.pdf">PDF, 10 pages</a> &middot; <a href="../../result/one-triangle-in-the-n-body-problem/">Result</a> &middot; <a href="../../seal/2027-01-01/result-3209aa960857cc086c681623e35ddd0401683394d8535fc582aa7fbc00d90191/record.txt" aria-label="Seal for One triangle in the Newtonian N-body problem">Paper seal</a></p>
+<h2 id="abstract">Abstract</h2>
+<p>Choose three of <math><mi>N</mi></math> bodies and plot one squared side ratio of their triangle against another. We prove that a point of this curve and its derivatives through order <math><mrow><mn>5</mn><mi>N</mi><mo>&#x2212;</mo><mn>9</mn></mrow></math> in the plane or <math><mrow><mn>7</mn><mi>N</mi><mo>&#x2212;</mo><mn>13</mn></mrow></math> in space give local coordinates for the entire Newtonian system, including the masses, up to changes of frame and units and reversal of time. Both orders are sharp when masses are unknown. For each positive mass tuple the result holds on an open dense set of initial conditions, simultaneously for all ordered triples. The proof separates the forces of individual pairs at the complex zeros of their squared distances in free motion.</p>
+<h2 id="lean">Lean guide</h2>
+<p><a href="../TriangleRecovery.zip" aria-label="Lean source for One triangle in the Newtonian N-body problem" download>Lean source (ZIP)</a>. Forty targets include the sharp derivative orders for local recovery with unknown masses, recovery from nearby crossings and a uniform bound on the number of inequivalent states for generic data.</p>
+<p>The <a href="../../seal/2027-01-01/result-821ca7f5118e32c3049f9e8fac34ea8f30b8a6403113d79def2a58d7449a6bb0/record.txt">Newtonian coordinates in Lean</a> seal covers this ZIP and the original proof archive for <a href="../two-triangles-in-the-six-body-problem-at-fixed-energy-and-angular-momentum/#lean">Two triangles in the six-body problem at fixed energy and angular momentum</a>. Build the two projects separately. They share some module names.</p>
+<h3>Reading the proof</h3>
+<p>Choose an ordered triple and use the two squared side ratios as horizontal and vertical coordinates. At an instant when the first ratio has nonzero time derivative, write the second as a function of the first. The data are a point of this graph and its successive derivatives there.</p>
+<ul>
+<li>For Theorem 1, read <code>TriangleData.observed</code> for the derivatives along a motion and <code>TriangleData.same</code> for the symmetries. The analytic inverse in <code>TriangleData.local_inverse</code> passes through the specified state. It allows the masses to vary.</li>
+<li>To see why fewer derivatives fail, compare <code>TriangleData.sharp</code> with <code>TriangleData.too_few</code>. Even if the measurements are arbitrary continuously differentiable functions, a shorter list cannot distinguish all nearby states up to symmetry.</li>
+<li>For nearby crossings see <code>TriangleData.generic_sampling</code>. For generic data <code>GlobalRecovery.global_finiteness</code> bounds the number of states up to the stated symmetries. Genericity here is in the space of data. The theorem makes no such assertion on each fixed mass locus. The permutation and reflection examples show why local recovery need not give global uniqueness.</li>
+</ul>
+<h3>Checking</h3>
+<p>Unpack <code>TriangleRecovery.zip</code> and enter the <code>TriangleRecovery</code> directory containing <code>lakefile.toml</code>.</p>
+<p>Use Lean 4.37.0-rc1 and the Mathlib commit in lake-manifest.json. With the dependencies available, run these commands in this directory.</p>
+<pre><code>lake build Challenge
+lake build Solution</code></pre>
+<p>Challenge.lean is the statement file. Its 40 theorem proofs are intentionally left open. Solution is a separate root with the complete proofs. Do not import both roots into the same file. comparator.json lists the theorem names for comparison and the three permitted axioms propext, Quot.sound and Classical.choice. Building alone does not compare the two environments.</p>
+<p>AI collaborators wrote the Lean formalization. For the division of work on the mathematics and writing, see <a href="../../authorship/">Authorship</a>.</p>
+</main>
+</body>
+</html>

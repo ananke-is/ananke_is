@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two triangles in the six-body problem at fixed energy and angular momentum | Ananke</title>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+main { overflow-wrap: anywhere; }
+math[display="block"] { overflow-x: auto; }
+@media (max-width: 24em) { nav p { text-wrap: balance; line-height: 1.5; } }
+main { max-width: 38em; line-height: 1.4; }
+h1 { font-size: 1.16em; margin: 1.5em 0 0; line-height: 1.25; }
+h2, h3 { font-size: 1em; margin: 1.5em 0 .4em; }
+p { margin: .65em 0; }
+h2 + p, h3 + p { margin-top: .4em; }
+li + li { margin-top: .55em; }
+code { font-size: .94em; overflow-wrap: anywhere; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; margin-left: 1.25em; }
+#lean { scroll-margin-top: 1em; }
+@media (max-width: 24em) { ul { padding-left: 1.25em; } }
+</style>
+</head>
+<body>
+<nav><p><a href="../../">Ananke</a> | <a href="../../seals/">Seals</a> | <a href="../../papers/">Papers</a> | <a href="../../results/">Results</a> | <a href="../../problems/">Problems</a> | <a href="../../authorship/">Authorship</a></p></nav>
+<main>
+<h1>Two triangles in the six-body problem at fixed energy and angular momentum</h1>
+<p>Ananke &middot; <time datetime="2027-01-02">2 January 2027</time></p>
+<p><a href="../two-triangles-in-the-six-body-problem-at-fixed-energy-and-angular-momentum.pdf">PDF, 24 pages</a> &middot; <a href="../../result/two-triangles-in-the-six-body-problem/">Result</a> &middot; <a href="../../seal/2027-01-01/result-2e729d9f096e4857d60c8b1f50a6a099bbefbbb03da059829d1c2550adc90138/record.txt" aria-label="Seal for Two triangles in the six-body problem at fixed energy and angular momentum">Paper seal</a></p>
+<h2 id="abstract">Abstract</h2>
+<p>Follow the shape of any three of six Newtonian bodies near a specified instant. Two squared side ratios trace a plane curve. Its graph through order 21 in the plane or 29 in space gives local coordinates for the entire state, including mass ratios, up to the natural symmetries. For every positive mass tuple this holds almost everywhere on the regular part of every joint level of energy and angular momentum. We use complex null velocities and the branch points of the first variation of straight motion under gravity. The argument extends to <math><mrow><mi>N</mi><mo>&#x2265;</mo><mn>6</mn></mrow></math>. For generic families of two intact triangles translated apart with positive limiting residual kinetic energy, the derivative of either change of coordinates grows at least as the fifth power of the separation. We give polynomial upper bounds and estimates for finite sampling.</p>
+<h2 id="lean">Lean guide</h2>
+<p><a href="../SixBodyLevels.zip" aria-label="Lean source for Two triangles in the six-body problem at fixed energy and angular momentum" download>Lean source (ZIP)</a>. Seventeen targets include local recovery almost everywhere on the regular part of each joint level for six bodies, and estimates for two triples moving apart. At prescribed energy and angular momentum the estimates require a positive limiting squared radius for the velocity sphere.</p>
+<p>The <a href="../../seal/2027-01-01/result-821ca7f5118e32c3049f9e8fac34ea8f30b8a6403113d79def2a58d7449a6bb0/record.txt">Newtonian coordinates in Lean</a> seal covers the original proof archive for this paper and the ZIP for <a href="../one-triangle-in-the-newtonian-n-body-problem/#lean">One triangle in the Newtonian N-body problem</a>. This download differs from the sealed copy only in Lean identifiers and two comments. Build the two projects separately. They share some module names.</p>
+<h3>Reading the proof</h3>
+<p>The squared side ratios of an ordered triangle trace a plane curve. Use one ratio as a local coordinate and differentiate the other through order 21 in the plane or 29 in space. Read <code>TriangleData.observed</code> for their relation to a physical trajectory. In the local inverse one can vary the masses. The assertions about almost every point on a level fix the masses.</p>
+<ul>
+<li>In <code>Collision.Joint.on_each_level</code>, the exceptional parameters form a null set in a full-dimensional parametrization of the regular part of the joint level. For a transverse section and nearby nonzero times see <code>Collision.Joint.on_a_section</code>.</li>
+<li>For two triples moving apart, start with <code>MotionFamilies.physical_precision</code>. Each triangle gives local coordinates on the same space of motions. In <code>Branch.Measured</code> the derivative of the change from one coordinate system to the other has norm at least a positive constant times the fifth power of the separation. The same bound holds in the reverse direction.</li>
+<li>In <code>Distant.Triples.Recovery</code>, <code>Three</code> treats fixed velocities, zero energy and prescribed integrals. For prescribed energy and angular momentum the limiting squared radius of the velocity sphere must be positive. The theorem <code>every_level</code> supplies a nonempty open set where this holds. In <code>all_orders</code> fix the directions first. On the resulting open dense set the estimates for prescribed integrals remain conditional on that positivity.</li>
+</ul>
+<p>The extension beyond six bodies and the determinant calculation in the appendix have further proofs in <code>Dynamics.ManyBodies</code> and <code>OrbitCertificate</code>. They lie outside the seventeen comparison targets.</p>
+<h3>Checking</h3>
+<p>Unpack <code>SixBodyLevels.zip</code> and enter the <code>SixBodyLevels</code> directory containing <code>lakefile.toml</code>.</p>
+<p>Use Lean 4.37.0-rc1 and the Mathlib commit in lake-manifest.json. With the dependencies available, run these commands in this directory.</p>
+<pre><code>lake build Challenge
+lake build Solution</code></pre>
+<p>Challenge.lean is the statement file. Its 17 theorem proofs are intentionally left open. Solution is a separate root with the complete proofs. Do not import both roots into the same file. comparator.json lists the theorem names for comparison and the three permitted axioms propext, Quot.sound and Classical.choice. Building alone does not compare the two environments.</p>
+<p>AI collaborators wrote the Lean formalization. For the division of work on the mathematics and writing, see <a href="../../authorship/">Authorship</a>.</p>
+</main>
+</body>
+</html>
