@@ -7,6 +7,12 @@
   <language>en</language>
   <atom:link href="https://ananke.is/rss/problems.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Szegedy, Conjecture 8.12</title>
+    <link>https://ananke.is/result/sparse-recovery-on-the-grandfather-graph/</link>
+    <guid isPermaLink="false">tag:ananke.is,2027:problems/galicza-pete-2026/Conjecture-8.12</guid>
+    <description>&lt;p&gt;P. Galicza and G. Pete, &lt;a href="https://doi.org/10.1007/s00440-025-01395-4"&gt;&lt;i&gt;Sparse reconstruction in spin systems II: Ising and other factor of IID measures&lt;/i&gt;&lt;/a&gt;, Probab. Theory Related Fields 195 (2026), 1359-1454&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2406.09232v2#page=71"&gt;Conjecture 8.12&lt;/a&gt; (Szegedy) false. A finitary factor on a nonunimodular transitive graph allows both kinds of sparse reconstruction&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/sparse-recovery-on-the-grandfather-graph/"&gt;Sparse recovery on the grandfather graph&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>J. van Benthem, B. ten Cate and X. Yang, Section 3.6</title>
     <link>https://ananke.is/result/ultrafilters-and-arithmetic-truth/</link>
     <guid isPermaLink="false">tag:ananke.is,2027:problems/van-benthem-ten-cate-yang-2026/Section-3.6</guid>

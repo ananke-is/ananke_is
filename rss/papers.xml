@@ -7,6 +7,12 @@
   <language>en</language>
   <atom:link href="https://ananke.is/rss/papers.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Sparse reconstruction on the grandfather graph</title>
+    <link>https://ananke.is/papers/sparse-reconstruction-on-the-grandfather-graph/</link>
+    <guid isPermaLink="false">https://ananke.is/papers/sparse-reconstruction-on-the-grandfather-graph/</guid><pubDate>02 Jan 2027 00:00:00 GMT</pubDate>
+    <description>&lt;p&gt;We construct a finitary factor of independent fair signs on Trofimov's grandfather graph. The output at each vertex is again a fair sign. There are decreasing sets of vertices whose minimum separation tends to infinity such that the outputs on each set determine every input sign almost surely. This remains true after independent thinning at any positive retention probability. The number of signs read has an exponential tail. The volume of the coding ball has finite moments of every positive order below one half. The half moment is infinite for every coding radius of this rule on the same input. The example disproves the transitive-graph formulation of a conjecture of Szegedy. The graph is nonunimodular.&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/papers/sparse-reconstruction-on-the-grandfather-graph.pdf"&gt;PDF, 5 pages&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/SparseRecovery.zip"&gt;Lean source (ZIP)&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/sparse-reconstruction-on-the-grandfather-graph/#lean"&gt;Lean guide&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>From powers to interpolation on a ray</title>
     <link>https://ananke.is/papers/from-powers-to-interpolation-on-a-ray/</link>
     <guid isPermaLink="false">https://ananke.is/papers/from-powers-to-interpolation-on-a-ray/</guid><pubDate>02 Jan 2027 00:00:00 GMT</pubDate>

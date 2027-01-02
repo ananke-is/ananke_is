@@ -7,6 +7,12 @@
   <language>en</language>
   <atom:link href="https://ananke.is/rss/lean.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Sparse reconstruction on the grandfather graph</title>
+    <link>https://ananke.is/papers/sparse-reconstruction-on-the-grandfather-graph/#lean</link>
+    <guid isPermaLink="false">https://ananke.is/papers/SparseRecovery.zip</guid>
+    <description>&lt;p&gt;The 15 statements cover the graph and its symmetries, the sampling and recovery theorems, the number of signs read, the sharp moment threshold for the coding volume and a criterion for triviality of the tail.&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/papers/SparseRecovery.zip"&gt;Lean source (ZIP)&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/sparse-reconstruction-on-the-grandfather-graph/#lean"&gt;Lean guide&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/sparse-reconstruction-on-the-grandfather-graph.pdf"&gt;Paper (PDF)&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>From powers to interpolation on a ray</title>
     <link>https://ananke.is/papers/from-powers-to-interpolation-on-a-ray/#lean</link>
     <guid isPermaLink="false">https://ananke.is/papers/RayRemainders.zip</guid>

@@ -7,6 +7,12 @@
   <language>en</language>
   <atom:link href="https://ananke.is/rss/results.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Sparse recovery on the grandfather graph</title>
+    <link>https://ananke.is/result/sparse-recovery-on-the-grandfather-graph/</link>
+    <guid isPermaLink="false">https://ananke.is/result/sparse-recovery-on-the-grandfather-graph/</guid>
+    <description>&lt;p&gt;Choose an end of the infinite 3-regular tree. Each vertex has a parent towards that end and two children. Join every vertex to its grandparent as well. The resulting grandfather graph is transitive and nonunimodular.&lt;/p&gt;&lt;p&gt;Give each vertex an independent fair sign. A rule commuting with every graph automorphism reads finitely many signs almost surely at each vertex and gives it a new fair sign. There are decreasing sets of vertices with empty intersection and minimum separation tending to infinity. The new signs on any one of these sets determine all the original signs almost surely.&lt;/p&gt;&lt;p&gt;Fix any positive retention probability and keep vertices independently with that probability. For almost every such sample, recovery still holds on its intersection with each of the decreasing sets. The exceptional inputs may depend on the sample.&lt;/p&gt;&lt;p&gt;The number of signs read at a vertex has an exponential tail. The volume of a sufficient ball has finite moments of every positive order below one half. For this rule on the same input, every coding ball has infinite moment of order one half.&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/results/60K/"&gt;60K Special processes&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>From powers to interpolation on a ray</title>
     <link>https://ananke.is/result/from-powers-to-interpolation-on-a-ray/</link>
     <guid isPermaLink="false">https://ananke.is/result/from-powers-to-interpolation-on-a-ray/</guid>
