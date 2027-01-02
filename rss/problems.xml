@@ -7,10 +7,34 @@
   <language>en</language>
   <atom:link href="https://ananke.is/rss/problems.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>L. Bombelli, Section 3</title>
+    <link>https://ananke.is/result/how-many-events-determine-a-spacetime/</link>
+    <guid isPermaLink="false">tag:ananke.is,2027:problems/bombelli-2000/Section-3</guid>
+    <description>&lt;p&gt;L. Bombelli, &lt;a href="https://doi.org/10.1063/1.1288494"&gt;&lt;i&gt;Statistical Lorentzian geometry and the closeness of Lorentzian manifolds&lt;/i&gt;&lt;/a&gt;, J. Math. Phys. 41 (2000), 6944-6958&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/gr-qc/0002053v2#page=8"&gt;Section 3&lt;/a&gt; conjecture (ii) is false. There is a smooth one-parameter family in which the order laws distinguish every pair at some finite size, yet no single size works for the entire family&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/how-many-events-determine-a-spacetime/"&gt;How many events determine a spacetime&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>P. J. Haine, M. Porta and J.-B. Teyssier, Question 2.4.16</title>
+    <link>https://ananke.is/result/on-the-stability-of-exodromy/</link>
+    <guid isPermaLink="false">tag:ananke.is,2027:problems/haine-porta-teyssier-2026/Question-2.4.16</guid>
+    <description>&lt;p&gt;P. J. Haine, M. Porta and J.-B. Teyssier, &lt;a href="https://doi.org/10.1112/topo.70091"&gt;&lt;i&gt;Exodromy beyond conicality&lt;/i&gt;&lt;/a&gt;, J. Topol. 19 (2026), no. 3, e70091. Numbering follows arXiv 2401.12825v2&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2401.12825v2#page=25"&gt;Question 2.4.16&lt;/a&gt; yes. The inclusion of the hypercompletion preserves constructible objects&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/on-the-stability-of-exodromy/"&gt;On the stability of exodromy&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>P. J. Haine, M. Porta and J.-B. Teyssier, Question 3.0.2</title>
+    <link>https://ananke.is/result/on-the-stability-of-exodromy/</link>
+    <guid isPermaLink="false">tag:ananke.is,2027:problems/haine-porta-teyssier-2026/Question-3.0.2</guid>
+    <description>&lt;p&gt;P. J. Haine, M. Porta and J.-B. Teyssier, &lt;a href="https://doi.org/10.1112/topo.70091"&gt;&lt;i&gt;Exodromy beyond conicality&lt;/i&gt;&lt;/a&gt;, J. Topol. 19 (2026), no. 3, e70091. Numbering follows arXiv 2401.12825v2&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2401.12825v2#page=26"&gt;Question 3.0.2&lt;/a&gt; no. For two nonempty small posets, the K&amp;#xFC;nneth formula holds for every pair of exodromic stratified &amp;#x221E;-topoi over them exactly when both posets satisfy the ascending chain condition&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/on-the-stability-of-exodromy/"&gt;On the stability of exodromy&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>P. J. Haine, M. Porta and J.-B. Teyssier, Question 3.0.3</title>
+    <link>https://ananke.is/result/on-the-stability-of-exodromy/</link>
+    <guid isPermaLink="false">tag:ananke.is,2027:problems/haine-porta-teyssier-2026/Question-3.0.3</guid>
+    <description>&lt;p&gt;P. J. Haine, M. Porta and J.-B. Teyssier, &lt;a href="https://doi.org/10.1112/topo.70091"&gt;&lt;i&gt;Exodromy beyond conicality&lt;/i&gt;&lt;/a&gt;, J. Topol. 19 (2026), no. 3, e70091. Numbering follows arXiv 2401.12825v2&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2401.12825v2#page=26"&gt;Question 3.0.3&lt;/a&gt; no. Exodromy can fail on an open subtopos with the induced stratification&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/on-the-stability-of-exodromy/"&gt;On the stability of exodromy&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>Szegedy, Conjecture 8.12</title>
     <link>https://ananke.is/result/sparse-recovery-on-the-grandfather-graph/</link>
     <guid isPermaLink="false">tag:ananke.is,2027:problems/galicza-pete-2026/Conjecture-8.12</guid>
-    <description>&lt;p&gt;P. Galicza and G. Pete, &lt;a href="https://doi.org/10.1007/s00440-025-01395-4"&gt;&lt;i&gt;Sparse reconstruction in spin systems II: Ising and other factor of IID measures&lt;/i&gt;&lt;/a&gt;, Probab. Theory Related Fields 195 (2026), 1359-1454&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2406.09232v2#page=71"&gt;Conjecture 8.12&lt;/a&gt; (Szegedy) false. A finitary factor on a nonunimodular transitive graph allows both kinds of sparse reconstruction&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/sparse-recovery-on-the-grandfather-graph/"&gt;Sparse recovery on the grandfather graph&lt;/a&gt;&lt;/p&gt;</description>
+    <description>&lt;p&gt;P. Galicza and G. Pete, &lt;a href="https://doi.org/10.1007/s00440-025-01395-4"&gt;&lt;i&gt;Sparse reconstruction in spin systems II: Ising and other factor of IID measures&lt;/i&gt;&lt;/a&gt;, Probab. Theory Related Fields 195 (2026), 1359-1454&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2406.09232v2#page=71"&gt;Conjecture 8.12&lt;/a&gt; (Szegedy) false. A finitary factor on a nonunimodular transitive graph allows both kinds of sparse reconstruction. For deterministic sampling on the integers, see &lt;a href="https://ananke.is/result/sparse-tails-on-the-integer-line/"&gt;Sparse tails on the integer line&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/sparse-recovery-on-the-grandfather-graph/"&gt;Sparse recovery on the grandfather graph&lt;/a&gt;&lt;/p&gt;</description>
   </item>
   <item>
     <title>J. van Benthem, B. ten Cate and X. Yang, Section 3.6</title>
@@ -28,7 +52,7 @@
     <title>Yu, Problem 4.2</title>
     <link>https://ananke.is/result/lines-in-a-closed-kakeya-set/</link>
     <guid isPermaLink="false">tag:ananke.is,2027:problems/tianyuan-2026/Problem-4.2</guid>
-    <description>&lt;p&gt;G. Barmpalias, S. Gao, J. He, T. Kihara, A. Nies, T. Slaman, C.-M. Tran, D. Turetsky, P. Welch, L. Yu and H. Zhang, &lt;a href="https://arxiv.org/abs/2608.26628v2"&gt;&lt;i&gt;Open Problems in Mathematical Logic&lt;/i&gt;&lt;/a&gt;, Tianyuan Workshop on Definability and Computation, 2026, arXiv 2608.26628v2&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2608.26628v2#page=8"&gt;Problem 4.2&lt;/a&gt; (Yu) no, even for a closed set&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/lines-in-a-closed-kakeya-set/"&gt;Lines in a closed Kakeya set&lt;/a&gt;&lt;/p&gt;</description>
+    <description>&lt;p&gt;G. Barmpalias, S. Gao, J. He, T. Kihara, A. Nies, T. Slaman, C.-M. Tran, D. Turetsky, P. Welch, L. Yu and H. Zhang, &lt;a href="https://arxiv.org/abs/2608.26628v2"&gt;&lt;i&gt;Open Problems in Mathematical Logic&lt;/i&gt;&lt;/a&gt;, Tianyuan Workshop on Definability and Computation, 2026, arXiv 2608.26628v2&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2608.26628v2#page=8"&gt;Problem 4.2&lt;/a&gt; (Yu) no, even for a closed set. For a closed example of area zero, see &lt;a href="https://ananke.is/result/minimality-in-closed-null-kakeya-sets/"&gt;Minimality in closed null Kakeya sets&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/lines-in-a-closed-kakeya-set/"&gt;Lines in a closed Kakeya set&lt;/a&gt;&lt;/p&gt;</description>
   </item>
   <item>
     <title>K. S. Kedlaya, Remark 1.4</title>
