@@ -7,6 +7,18 @@
   <language>en</language>
   <atom:link href="https://ananke.is/rss/lean.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Extending a fair prefix</title>
+    <link>https://ananke.is/papers/extending-a-fair-prefix/#lean</link>
+    <guid isPermaLink="false">https://ananke.is/papers/FairPrefixes.zip</guid>
+    <description>&lt;p&gt;The 57 statements cover the shortest obstruction for fixed frequencies, the finite test for continuation, all possible next letters, the rule of Tijdeman with ties and the obstructions that persist when the frequencies change.&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/papers/FairPrefixes.zip"&gt;Lean source (ZIP)&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/extending-a-fair-prefix/#lean"&gt;Lean guide&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/extending-a-fair-prefix.pdf"&gt;Paper (PDF)&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Metric graphs with the same distance distribution</title>
+    <link>https://ananke.is/papers/metric-graphs-with-the-same-distance-distribution/#lean</link>
+    <guid isPermaLink="false">https://ananke.is/papers/GraphDistances.zip</guid>
+    <description>&lt;p&gt;The 46 statements cover the shortest path metric, normalized length, equality of the distance distributions, the difference in cycle ranks and the absence of a homotopy equivalence. They include the examples without leaves.&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/papers/GraphDistances.zip"&gt;Lean source (ZIP)&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/metric-graphs-with-the-same-distance-distribution/#lean"&gt;Lean guide&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/metric-graphs-with-the-same-distance-distribution.pdf"&gt;Paper (PDF)&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>Sparse reconstruction on the grandfather graph</title>
     <link>https://ananke.is/papers/sparse-reconstruction-on-the-grandfather-graph/#lean</link>
     <guid isPermaLink="false">https://ananke.is/papers/SparseRecovery.zip</guid>

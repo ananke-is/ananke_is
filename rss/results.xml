@@ -7,6 +7,18 @@
   <language>en</language>
   <atom:link href="https://ananke.is/rss/results.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Extending a fair prefix</title>
+    <link>https://ananke.is/result/extending-a-fair-prefix/</link>
+    <guid isPermaLink="false">https://ananke.is/result/extending-a-fair-prefix/</guid>
+    <description>&lt;p&gt;Fix an alphabet of d&amp;#x2265;2 letters and give them positive frequencies summing to one. A word is fair if, in every prefix, the count of each letter differs from the prefix length times its frequency by at most 1&amp;#x2212;(1/(2d&amp;#x2212;2)).&lt;/p&gt;&lt;p&gt;Every fair word on two letters has a fair infinite continuation. The same holds for a fair word of length one on any alphabet. With three or more letters there are frequencies for which a word of length two meets the bound strictly but no third letter is possible.&lt;/p&gt;&lt;p&gt;For prescribed frequencies a finite test decides whether a fair prefix has a fair infinite continuation and gives all possible next letters of such a continuation. Whenever a continuation exists, Tijdeman's rule gives one regardless of how ties are settled.&lt;/p&gt;&lt;p&gt;Even allowing new frequencies for the entire word need not help. On three letters, 00100110002 meets the bound strictly for frequencies (28,14,1)/43. For any frequencies that keep the prefix fair, the four zeros by time five force a zero at time twelve. The three ones by time seven force a one in the same position. Such obstructions exist on every larger alphabet as well.&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/results/68R/"&gt;68R Discrete mathematics in relation to computer science&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Metric graphs with the same distance law</title>
+    <link>https://ananke.is/result/metric-graphs-with-the-same-distance-law/</link>
+    <guid isPermaLink="false">https://ananke.is/result/metric-graphs-with-the-same-distance-law/</guid>
+    <description>&lt;p&gt;Give a finite connected metric graph its shortest path metric and choose two points independently according to length divided by total length. The distribution of the distance between them does not determine the homotopy type of the graph.&lt;/p&gt;&lt;p&gt;Identify the initial points of six unit intervals. In one graph identify three of the other endpoints and leave the rest separate. In the other graph identify the six endpoints in pairs. The graphs have the same distance distribution and first Betti numbers two and three, respectively.&lt;/p&gt;&lt;p&gt;Choose a random centre and draw a closed ball of radius one half. Its length is less than one with probability one quarter in the first graph. In the second graph every such ball has length at least one.&lt;/p&gt;&lt;p&gt;Even among graphs without leaves, the first Betti numbers of two graphs with the same distance distribution can differ by any positive integer. The examples also work after rescaling each graph to total length one.&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/results/05C/"&gt;05C Graph theory&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>How many events determine a spacetime</title>
     <link>https://ananke.is/result/how-many-events-determine-a-spacetime/</link>
     <guid isPermaLink="false">https://ananke.is/result/how-many-events-determine-a-spacetime/</guid>

@@ -7,6 +7,18 @@
   <language>en</language>
   <atom:link href="https://ananke.is/rss/papers.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Extending a fair prefix</title>
+    <link>https://ananke.is/papers/extending-a-fair-prefix/</link>
+    <guid isPermaLink="false">https://ananke.is/papers/extending-a-fair-prefix/</guid><pubDate>02 Jan 2027 00:00:00 GMT</pubDate>
+    <description>&lt;p&gt;A finite word can satisfy the discrepancy bound in the chairman assignment problem and leave no possible next letter. With prescribed frequencies this first happens at length two on every alphabet of size at least three. We give a finite test for infinite continuation and determine all possible next letters. We also construct prefixes which cannot be prolonged by one letter even if all the frequencies may be changed. This answers a question of Berth&amp;#xE9;, Carton, Chevallier, Steiner and Yassawi.&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/papers/extending-a-fair-prefix.pdf"&gt;PDF, 4 pages&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/FairPrefixes.zip"&gt;Lean source (ZIP)&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/extending-a-fair-prefix/#lean"&gt;Lean guide&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Metric graphs with the same distance distribution</title>
+    <link>https://ananke.is/papers/metric-graphs-with-the-same-distance-distribution/</link>
+    <guid isPermaLink="false">https://ananke.is/papers/metric-graphs-with-the-same-distance-distribution/</guid><pubDate>02 Jan 2027 00:00:00 GMT</pubDate>
+    <description>&lt;p&gt;The distribution of the distance between two independent uniform points on a metric graph does not determine its homotopy type. We give two graphs of six unit edges each, with the same distance distribution and first Betti numbers two and three. This answers a question of M&amp;#xE9;moli and Needham. Even among graphs without leaves the two Betti numbers can differ by any positive integer.&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/papers/metric-graphs-with-the-same-distance-distribution.pdf"&gt;PDF, 3 pages&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/GraphDistances.zip"&gt;Lean source (ZIP)&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/metric-graphs-with-the-same-distance-distribution/#lean"&gt;Lean guide&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>Sparse reconstruction on the grandfather graph</title>
     <link>https://ananke.is/papers/sparse-reconstruction-on-the-grandfather-graph/</link>
     <guid isPermaLink="false">https://ananke.is/papers/sparse-reconstruction-on-the-grandfather-graph/</guid><pubDate>02 Jan 2027 00:00:00 GMT</pubDate>
