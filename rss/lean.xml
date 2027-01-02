@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Ananke | Lean</title>
+  <link>https://ananke.is/papers/</link>
+  <description>Lean source, proof guides and the scope of each formalization.</description>
+  <language>en</language>
+  <atom:link href="https://ananke.is/rss/lean.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>One triangle in the Newtonian N-body problem</title>
+    <link>https://ananke.is/papers/one-triangle-in-the-newtonian-n-body-problem/#lean</link>
+    <guid isPermaLink="false">https://ananke.is/papers/TriangleRecovery.zip</guid>
+    <description>&lt;p&gt;Forty targets include the sharp derivative orders for local recovery with unknown masses, recovery from nearby crossings and a uniform bound on the number of inequivalent states for generic data.&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/papers/TriangleRecovery.zip"&gt;Lean source (ZIP)&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/one-triangle-in-the-newtonian-n-body-problem/#lean"&gt;Lean guide&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/one-triangle-in-the-newtonian-n-body-problem.pdf"&gt;Paper (PDF)&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Two triangles in the six-body problem at fixed energy and angular momentum</title>
+    <link>https://ananke.is/papers/two-triangles-in-the-six-body-problem-at-fixed-energy-and-angular-momentum/#lean</link>
+    <guid isPermaLink="false">https://ananke.is/papers/SixBodyLevels.zip</guid>
+    <description>&lt;p&gt;Seventeen targets include local recovery almost everywhere on the regular part of each joint level for six bodies, and estimates for two triples moving apart. At prescribed energy and angular momentum the estimates require a positive limiting squared radius for the velocity sphere.&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/papers/SixBodyLevels.zip"&gt;Lean source (ZIP)&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/two-triangles-in-the-six-body-problem-at-fixed-energy-and-angular-momentum/#lean"&gt;Lean guide&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/two-triangles-in-the-six-body-problem-at-fixed-energy-and-angular-momentum.pdf"&gt;Paper (PDF)&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Finite samples with named points</title>
+    <link>https://ananke.is/papers/finite-samples-with-named-points/#lean</link>
+    <guid isPermaLink="false">https://ananke.is/papers/NamedSamples.zip</guid>
+    <description>&lt;p&gt;Twenty-five targets include the four-name obstruction on six points and the three overlapping subsets that defeat a common match on twelve points.&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/papers/NamedSamples.zip"&gt;Lean source (ZIP)&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/finite-samples-with-named-points/#lean"&gt;Lean guide&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/finite-samples-with-named-points.pdf"&gt;Paper (PDF)&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>The exact rate of a randomized schedule</title>
+    <link>https://ananke.is/papers/the-exact-rate-of-a-randomized-schedule/#lean</link>
+    <guid isPermaLink="false">https://ananke.is/papers/ListRate.zip</guid>
+    <description>&lt;p&gt;ListRate gives a direct proof for a list chosen in advance. Twelve targets give the exact limiting rate, strict loss at every finite horizon for positive perturbations, and a decoder for the ordered word.&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/papers/ListRate.zip"&gt;Lean source (ZIP)&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/the-exact-rate-of-a-randomized-schedule/#lean"&gt;Lean guide&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/the-exact-rate-of-a-randomized-schedule.pdf"&gt;Paper (PDF)&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Exact simulation by feedback at every horizon</title>
+    <link>https://ananke.is/papers/exact-simulation-by-feedback-at-every-horizon/#lean</link>
+    <guid isPermaLink="false">https://ananke.is/papers/FeedbackPlans.zip</guid>
+    <description>&lt;p&gt;Forty-five targets include the exact optimum at every horizon, the cost of fixing a single decoder for two policies, and finite comparisons with lists chosen in advance.&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/papers/FeedbackPlans.zip"&gt;Lean source (ZIP)&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/exact-simulation-by-feedback-at-every-horizon/#lean"&gt;Lean guide&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/exact-simulation-by-feedback-at-every-horizon.pdf"&gt;Paper (PDF)&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>One graph for ultrafilter preservation and arithmetic truth</title>
+    <link>https://ananke.is/papers/one-graph-for-ultrafilter-preservation-and-arithmetic-truth/#lean</link>
+    <guid isPermaLink="false">https://ananke.is/papers/UltrafilterImages.zip</guid>
+    <description>&lt;p&gt;Seven targets include the graph, uniform reductions for the fragments and the primitive recursive permutations for countable bases.&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/papers/UltrafilterImages.zip"&gt;Lean source (ZIP)&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/one-graph-for-ultrafilter-preservation-and-arithmetic-truth/#lean"&gt;Lean guide&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/one-graph-for-ultrafilter-preservation-and-arithmetic-truth.pdf"&gt;Paper (PDF)&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Partition rank with one new index per mode</title>
+    <link>https://ananke.is/papers/partition-rank-with-one-new-index-per-mode/#lean</link>
+    <guid isPermaLink="false">https://ananke.is/papers/PartitionRankTest.zip</guid>
+    <description>&lt;p&gt;Thirty targets include the sharp bounds and a construction that fixes every mixed entry before the outside binary array is chosen.&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/papers/PartitionRankTest.zip"&gt;Lean source (ZIP)&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/partition-rank-with-one-new-index-per-mode/#lean"&gt;Lean guide&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/partition-rank-with-one-new-index-per-mode.pdf"&gt;Paper (PDF)&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Exceptional slopes of a Kakeya set</title>
+    <link>https://ananke.is/papers/exceptional-slopes-of-a-kakeya-set/#lean</link>
+    <guid isPermaLink="false">https://ananke.is/papers/KakeyaSlopes.zip</guid>
+    <description>&lt;p&gt;Eight targets include the finite threshold and the order of all Kakeya subsets for any prescribed countably infinite set of exceptional slopes.&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/papers/KakeyaSlopes.zip"&gt;Lean source (ZIP)&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/exceptional-slopes-of-a-kakeya-set/#lean"&gt;Lean guide&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/exceptional-slopes-of-a-kakeya-set-v2.pdf"&gt;Paper (PDF)&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Eight chores for three agents</title>
+    <link>https://ananke.is/papers/eight-chores-for-three-agents/#lean</link>
+    <guid isPermaLink="false">https://ananke.is/papers/ChoresAtEight.zip</guid>
+    <description>&lt;p&gt;Nine targets cover both thresholds. The source includes six trees of comparisons and a proof that their checker is sound.&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/papers/ChoresAtEight.zip"&gt;Lean source (ZIP)&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/eight-chores-for-three-agents/#lean"&gt;Lean guide&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/eight-chores-for-three-agents.pdf"&gt;Paper (PDF)&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Lines in a closed Kakeya set</title>
+    <link>https://ananke.is/papers/lines-in-a-closed-kakeya-set/#lean</link>
+    <guid isPermaLink="false">https://ananke.is/papers/ClosedLinesAndReturns.zip</guid>
+    <description>&lt;p&gt;The eight targets cover all twelve numbered results. One target gives the joint conclusions for a single example.&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/papers/ClosedLinesAndReturns.zip"&gt;Lean source (ZIP)&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/lines-in-a-closed-kakeya-set/#lean"&gt;Lean guide&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/lines-in-a-closed-kakeya-set-v2.pdf"&gt;Paper (PDF)&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Multiplication of the Witt ideal of a perfect valuation ring</title>
+    <link>https://ananke.is/papers/multiplication-of-the-witt-ideal-of-a-perfect-valuation-ring/#lean</link>
+    <guid isPermaLink="false">https://ananke.is/papers/WittProduct.zip</guid>
+    <description>&lt;p&gt;Five targets cover Theorem 1, Lemma 2 and Corollary 3 for the ordinary tensor product.&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/papers/WittProduct.zip"&gt;Lean source (ZIP)&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/multiplication-of-the-witt-ideal-of-a-perfect-valuation-ring/#lean"&gt;Lean guide&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/multiplication-of-the-witt-ideal-of-a-perfect-valuation-ring.pdf"&gt;Paper (PDF)&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>A threshold graph without local rigidity</title>
+    <link>https://ananke.is/papers/a-threshold-graph-without-local-rigidity/#lean</link>
+    <guid isPermaLink="false">https://ananke.is/papers/RationalThreshold.zip</guid>
+    <description>&lt;p&gt;Nine targets include the counterexample and the distinct conclusion for the action of the full automorphism group.&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/papers/RationalThreshold.zip"&gt;Lean source (ZIP)&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/a-threshold-graph-without-local-rigidity/#lean"&gt;Lean guide&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/a-threshold-graph-without-local-rigidity.pdf"&gt;Paper (PDF)&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+</channel>
+</rss>

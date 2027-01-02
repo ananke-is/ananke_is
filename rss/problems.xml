@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Ananke | Problems</title>
+  <link>https://ananke.is/problems/</link>
+  <description>Answers to published questions, with the original sources.</description>
+  <language>en</language>
+  <atom:link href="https://ananke.is/rss/problems.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>J. van Benthem, B. ten Cate and X. Yang, Section 3.6</title>
+    <link>https://ananke.is/result/ultrafilters-and-arithmetic-truth/</link>
+    <guid isPermaLink="false">tag:ananke.is,2027:problems/van-benthem-ten-cate-yang-2026/Section-3.6</guid>
+    <description>&lt;p&gt;J. van Benthem, B. ten Cate and X. Yang, &lt;a href="https://arxiv.org/abs/2603.12171v1"&gt;&lt;i&gt;When Do Modal Definability and Preservation Theorems Transfer to the Finite?&lt;/i&gt;&lt;/a&gt;, arXiv 2603.12171v1&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2603.12171v1#page=17"&gt;Section 3.6&lt;/a&gt; yes, one binary relation suffices&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/ultrafilters-and-arithmetic-truth/"&gt;Ultrafilters and arithmetic truth&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>N. Teh, Section 7</title>
+    <link>https://ananke.is/result/eight-chores-for-three-agents/</link>
+    <guid isPermaLink="false">tag:ananke.is,2027:problems/teh-2026/Section-7</guid>
+    <description>&lt;p&gt;N. Teh, &lt;a href="https://arxiv.org/abs/2611.25892v1"&gt;&lt;i&gt;Closing Gaps in Temporal Fair Division for Chores&lt;/i&gt;&lt;/a&gt;, arXiv 2611.25892v1&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2611.25892v1#page=10"&gt;Section 7&lt;/a&gt; with three agents, nine is the smallest number of chores for which envy-freeness up to one chore at every prefix can fail. Nine is also the minimum for which no finite approximation factor works uniformly. For positive costs see also &lt;a href="https://ananke.is/references/#eight-chores"&gt;Henry Chan Jung&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/eight-chores-for-three-agents/"&gt;Eight chores for three agents&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Yu, Problem 4.2</title>
+    <link>https://ananke.is/result/lines-in-a-closed-kakeya-set/</link>
+    <guid isPermaLink="false">tag:ananke.is,2027:problems/tianyuan-2026/Problem-4.2</guid>
+    <description>&lt;p&gt;G. Barmpalias, S. Gao, J. He, T. Kihara, A. Nies, T. Slaman, C.-M. Tran, D. Turetsky, P. Welch, L. Yu and H. Zhang, &lt;a href="https://arxiv.org/abs/2608.26628v2"&gt;&lt;i&gt;Open Problems in Mathematical Logic&lt;/i&gt;&lt;/a&gt;, Tianyuan Workshop on Definability and Computation, 2026, arXiv 2608.26628v2&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2608.26628v2#page=8"&gt;Problem 4.2&lt;/a&gt; (Yu) no, even for a closed set&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/lines-in-a-closed-kakeya-set/"&gt;Lines in a closed Kakeya set&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>K. S. Kedlaya, Remark 1.4</title>
+    <link>https://ananke.is/result/multiplication-of-the-witt-ideal/</link>
+    <guid isPermaLink="false">tag:ananke.is,2027:problems/kedlaya-2016/Remark-1.4</guid>
+    <description>&lt;p&gt;K. S. Kedlaya, &lt;a href="https://arxiv.org/abs/1602.09016v5"&gt;&lt;i&gt;Some ring-theoretic properties of A_inf&lt;/i&gt;&lt;/a&gt;, arXiv 1602.09016v5&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/1602.09016v5#page=3"&gt;Remark 1.4&lt;/a&gt; yes, multiplication is an isomorphism&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/multiplication-of-the-witt-ideal/"&gt;Multiplication of the Witt ideal&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>D. C. Lockett and H. D. Macpherson, Conjecture 4.5</title>
+    <link>https://ananke.is/result/local-rigidity-of-a-countable-graph/</link>
+    <guid isPermaLink="false">tag:ananke.is,2027:problems/lockett-macpherson-2012/Conjecture-4.5</guid>
+    <description>&lt;p&gt;D. C. Lockett and H. D. Macpherson, &lt;a href="https://arxiv.org/abs/1207.2649v1"&gt;&lt;i&gt;Orbit-equivalent infinite permutation groups&lt;/i&gt;&lt;/a&gt;, arXiv 1207.2649v1&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/1207.2649v1#page=14"&gt;Conjecture 4.5&lt;/a&gt; false. A countable threshold graph fails local rigidity although its full automorphism group acts locally rigidly&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/local-rigidity-of-a-countable-graph/"&gt;Local rigidity of a countable graph&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>K. S. Kedlaya, Remark 1.3</title>
+    <link>https://ananke.is/result/two-witt-modifications/</link>
+    <guid isPermaLink="false">tag:ananke.is,2027:problems/kedlaya-2016/Remark-1.3</guid>
+    <description>&lt;p&gt;K. S. Kedlaya, &lt;a href="https://arxiv.org/abs/1602.09016v5"&gt;&lt;i&gt;Some ring-theoretic properties of A_inf&lt;/i&gt;&lt;/a&gt;, arXiv 1602.09016v5&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/1602.09016v5#page=2"&gt;Remark 1.3&lt;/a&gt; coherence after inverting p fails in general&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/two-witt-modifications/"&gt;Two Witt modifications&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Nies, Problem 2.3</title>
+    <link>https://ananke.is/result/above-each-prefix/</link>
+    <guid isPermaLink="false">tag:ananke.is,2027:problems/tianyuan-2026/Problem-2.3</guid>
+    <description>&lt;p&gt;G. Barmpalias, S. Gao, J. He, T. Kihara, A. Nies, T. Slaman, C.-M. Tran, D. Turetsky, P. Welch, L. Yu and H. Zhang, &lt;a href="https://arxiv.org/abs/2608.26628v2"&gt;&lt;i&gt;Open Problems in Mathematical Logic&lt;/i&gt;&lt;/a&gt;, Tianyuan Workshop on Definability and Computation, 2026, arXiv 2608.26628v2&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2608.26628v2#page=4"&gt;Problem 2.3&lt;/a&gt; (Nies) yes. See also &lt;a href="https://ananke.is/references/tianyuan/#nie-2-3"&gt;Zirun Nie&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/above-each-prefix/"&gt;Above each prefix&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>J. Draisma and T. Karam, Question 1.2</title>
+    <link>https://ananke.is/result/one-new-index-per-mode/</link>
+    <guid isPermaLink="false">tag:ananke.is,2027:problems/draisma-karam-2023/Question-1.2</guid>
+    <description>&lt;p&gt;J. Draisma and T. Karam, &lt;a href="https://arxiv.org/abs/2303.03485v1"&gt;&lt;i&gt;On subtensors of high partition rank&lt;/i&gt;&lt;/a&gt;, arXiv 2303.03485v1&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2303.03485v1#page=2"&gt;Question 1.2&lt;/a&gt; yes when d=2 or r=1, and no otherwise&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/one-new-index-per-mode/"&gt;One new index per mode&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>H. Guo and E. Reinecke, Remark 5.9</title>
+    <link>https://ananke.is/result/a-line-on-a-punctured-prism/</link>
+    <guid isPermaLink="false">tag:ananke.is,2027:problems/guo-reinecke-2022/Remark-5.9</guid>
+    <description>&lt;p&gt;H. Guo and E. Reinecke, &lt;a href="https://arxiv.org/abs/2203.09490v3"&gt;&lt;i&gt;A prismatic approach to crystalline local systems&lt;/i&gt;&lt;/a&gt;, Invent. Math., arXiv 2203.09490v3&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2203.09490v3#page=51"&gt;Remark 5.9&lt;/a&gt; no&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/a-line-on-a-punctured-prism/"&gt;A line on a punctured prism&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>He, Problem 5.2</title>
+    <link>https://ananke.is/result/all-finite-degrees-in-turn/</link>
+    <guid isPermaLink="false">tag:ananke.is,2027:problems/tianyuan-2026/Problem-5.2</guid>
+    <description>&lt;p&gt;G. Barmpalias, S. Gao, J. He, T. Kihara, A. Nies, T. Slaman, C.-M. Tran, D. Turetsky, P. Welch, L. Yu and H. Zhang, &lt;a href="https://arxiv.org/abs/2608.26628v2"&gt;&lt;i&gt;Open Problems in Mathematical Logic&lt;/i&gt;&lt;/a&gt;, Tianyuan Workshop on Definability and Computation, 2026, arXiv 2608.26628v2&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2608.26628v2#page=8"&gt;Problem 5.2&lt;/a&gt; (He) no. Montalb&amp;#xE1;n and Nies asked &lt;a href="https://math.berkeley.edu/~antonio/papers/BorelEMU.pdf#page=6"&gt;Question 2.8&lt;/a&gt;. See also the negative answer of &lt;a href="https://ananke.is/references/tianyuan/#borel-fields"&gt;Zirun Nie&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/all-finite-degrees-in-turn/"&gt;All finite degrees in turn&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>B. Bodor, Question 6.1</title>
+    <link>https://ananke.is/result/a-thread-from-a-colouring/</link>
+    <guid isPermaLink="false">tag:ananke.is,2027:problems/bodor-2026/Question-6.1</guid>
+    <description>&lt;p&gt;B. Bodor, &lt;a href="https://arxiv.org/abs/2604.08365v2"&gt;&lt;i&gt;Equivalences of promise compactness principles&lt;/i&gt;&lt;/a&gt;, arXiv 2604.08365v2&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2604.08365v2#page=24"&gt;Question 6.1&lt;/a&gt; yes&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/a-thread-from-a-colouring/"&gt;A thread from a colouring&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>B. Bodor, Conjecture 6.2</title>
+    <link>https://ananke.is/result/a-thread-from-a-colouring/</link>
+    <guid isPermaLink="false">tag:ananke.is,2027:problems/bodor-2026/Conjecture-6.2</guid>
+    <description>&lt;p&gt;B. Bodor, &lt;a href="https://arxiv.org/abs/2604.08365v2"&gt;&lt;i&gt;Equivalences of promise compactness principles&lt;/i&gt;&lt;/a&gt;, arXiv 2604.08365v2&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2604.08365v2#page=24"&gt;Conjecture 6.2&lt;/a&gt; true&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/a-thread-from-a-colouring/"&gt;A thread from a colouring&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>C. Tardif, Problem 5.1</title>
+    <link>https://ananke.is/result/a-thread-from-a-colouring/</link>
+    <guid isPermaLink="false">tag:ananke.is,2027:problems/tardif-2025/Problem-5.1</guid>
+    <description>&lt;p&gt;C. Tardif, &lt;a href="https://arxiv.org/abs/2508.14838v4"&gt;&lt;i&gt;Constraint satisfaction problems, compactness and non-measurable sets&lt;/i&gt;&lt;/a&gt;, arXiv 2508.14838v4&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2508.14838v4#page=7"&gt;Problem 5.1&lt;/a&gt; yes&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/a-thread-from-a-colouring/"&gt;A thread from a colouring&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Kihara, Problem 3.2</title>
+    <link>https://ananke.is/result/quantifier-patterns-ii/</link>
+    <guid isPermaLink="false">tag:ananke.is,2027:problems/tianyuan-2026/Problem-3.2</guid>
+    <description>&lt;p&gt;G. Barmpalias, S. Gao, J. He, T. Kihara, A. Nies, T. Slaman, C.-M. Tran, D. Turetsky, P. Welch, L. Yu and H. Zhang, &lt;a href="https://arxiv.org/abs/2608.26628v2"&gt;&lt;i&gt;Open Problems in Mathematical Logic&lt;/i&gt;&lt;/a&gt;, Tianyuan Workshop on Definability and Computation, 2026, arXiv 2608.26628v2&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2608.26628v2#page=7"&gt;Problem 3.2&lt;/a&gt; (Kihara) yes. See also &lt;a href="https://ananke.is/references/tianyuan/#nie-3-2"&gt;Zirun Nie&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/quantifier-patterns-ii/"&gt;Quantifier patterns II&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Kihara, Problem 3.1</title>
+    <link>https://ananke.is/result/quantifier-patterns-i/</link>
+    <guid isPermaLink="false">tag:ananke.is,2027:problems/tianyuan-2026/Problem-3.1</guid>
+    <description>&lt;p&gt;G. Barmpalias, S. Gao, J. He, T. Kihara, A. Nies, T. Slaman, C.-M. Tran, D. Turetsky, P. Welch, L. Yu and H. Zhang, &lt;a href="https://arxiv.org/abs/2608.26628v2"&gt;&lt;i&gt;Open Problems in Mathematical Logic&lt;/i&gt;&lt;/a&gt;, Tianyuan Workshop on Definability and Computation, 2026, arXiv 2608.26628v2&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2608.26628v2#page=7"&gt;Problem 3.1&lt;/a&gt; (Kihara) 13 many-one classes for &amp;#x3A3;_4^0 patterns, 6 for &amp;#x3A0;_4^0 patterns and 17 di-equivalence classes for &amp;#x3A3;_4^0 patterns with di-complete representatives. If each representative need only be many-one complete, every countable cardinal at least 13 is possible for di-equivalence. See also &lt;a href="https://ananke.is/references/tianyuan/#higuchi"&gt;Joaquim Reizi Higuchi&lt;/a&gt; and &lt;a href="https://ananke.is/references/tianyuan/#nie-3-1"&gt;Zirun Nie&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/quantifier-patterns-i/"&gt;Quantifier patterns I&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Nies, Problem 21</title>
+    <link>https://ananke.is/result/outer-automorphism-and-eventual-equality/</link>
+    <guid isPermaLink="false">tag:ananke.is,2027:problems/tianyuan-2025/Problem-21</guid>
+    <description>&lt;p&gt;G. Barmpalias, N. Bazhenov, C. T. Chong, W. Dai, S. Gao, J. L. Goh, J. He, K. M. S. Ng, A. Nies, T. Slaman, R. Thornton, W. Wang, J. Yu and L. Yu, &lt;a href="https://arxiv.org/abs/2507.03972v1"&gt;&lt;i&gt;Open Problems in Computability Theory and Descriptive Set Theory&lt;/i&gt;&lt;/a&gt;, Tianyuan Workshop on Computability Theory and Descriptive Set Theory, 2025, arXiv 2507.03972v1&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2507.03972v1#page=7"&gt;Problem 21&lt;/a&gt; (Nies) no. See also &lt;a href="https://ananke.is/references/tianyuan/#lupini"&gt;Martino Lupini&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/outer-automorphism-and-eventual-equality/"&gt;Outer automorphism and eventual equality&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Nies, Problem 2.1</title>
+    <link>https://ananke.is/result/outer-automorphism-and-eventual-equality/</link>
+    <guid isPermaLink="false">tag:ananke.is,2027:problems/tianyuan-2026/Problem-2.1</guid>
+    <description>&lt;p&gt;G. Barmpalias, S. Gao, J. He, T. Kihara, A. Nies, T. Slaman, C.-M. Tran, D. Turetsky, P. Welch, L. Yu and H. Zhang, &lt;a href="https://arxiv.org/abs/2608.26628v2"&gt;&lt;i&gt;Open Problems in Mathematical Logic&lt;/i&gt;&lt;/a&gt;, Tianyuan Workshop on Definability and Computation, 2026, arXiv 2608.26628v2&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2608.26628v2#page=3"&gt;Problem 2.1&lt;/a&gt; (Nies) no. See also &lt;a href="https://ananke.is/references/tianyuan/#lupini"&gt;Martino Lupini&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/outer-automorphism-and-eventual-equality/"&gt;Outer automorphism and eventual equality&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Gao, Problem 11.1</title>
+    <link>https://ananke.is/result/outer-automorphism-and-eventual-equality/</link>
+    <guid isPermaLink="false">tag:ananke.is,2027:problems/tianyuan-2026/Problem-11.1</guid>
+    <description>&lt;p&gt;G. Barmpalias, S. Gao, J. He, T. Kihara, A. Nies, T. Slaman, C.-M. Tran, D. Turetsky, P. Welch, L. Yu and H. Zhang, &lt;a href="https://arxiv.org/abs/2608.26628v2"&gt;&lt;i&gt;Open Problems in Mathematical Logic&lt;/i&gt;&lt;/a&gt;, Tianyuan Workshop on Definability and Computation, 2026, arXiv 2608.26628v2&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/pdf/2608.26628v2#page=13"&gt;Problem 11.1&lt;/a&gt; (Gao) yes. See also &lt;a href="https://ananke.is/references/tianyuan/#peng-11-1"&gt;Xuyang Peng&lt;/a&gt;. For omega-stable theories in which all finite tuples have finite U-rank see &lt;a href="https://ananke.is/references/tianyuan/#nie-11-1"&gt;Zirun Nie&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/result/outer-automorphism-and-eventual-equality/"&gt;Outer automorphism and eventual equality&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+</channel>
+</rss>
