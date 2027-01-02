@@ -7,6 +7,12 @@
   <language>en</language>
   <atom:link href="https://ananke.is/rss/papers.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>From powers to interpolation on a ray</title>
+    <link>https://ananke.is/papers/from-powers-to-interpolation-on-a-ray/</link>
+    <guid isPermaLink="false">https://ananke.is/papers/from-powers-to-interpolation-on-a-ray/</guid><pubDate>02 Jan 2027 00:00:00 GMT</pubDate>
+    <description>&lt;p&gt;Let T=B(xd^2/dx^2+ud/dx), where u is real and B is a real formal power series with B(0)=1. Suppose Tx^n has only strictly positive real roots for arbitrarily large n. Then for every nonzero real polynomial f, the number of sign changes of Tf on (0,&amp;#x221E;) is at least the number of roots of f on [0,&amp;#x221E;), counted with multiplicity. Equivalently, arbitrary remainders of f modulo R and of Tf modulo S determine a unique f of degree below N=deg(R)+deg(S). Here R,S are monic, R splits over [0,&amp;#x221E;) and S is nonnegative there. The moduli may share roots. For monic solutions of degrees N and N+1 with both remainders zero, the quotients Tf/S have strictly positive Wronskian on the whole real line. If the parameter in the tests varies with n and both n and n+u tend to infinity, the same conclusions hold for every fixed positive parameter.&lt;/p&gt;&lt;p&gt;&lt;a href="https://ananke.is/papers/from-powers-to-interpolation-on-a-ray.pdf"&gt;PDF, 12 pages&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/RayRemainders.zip"&gt;Lean source (ZIP)&lt;/a&gt; &amp;middot; &lt;a href="https://ananke.is/papers/from-powers-to-interpolation-on-a-ray/#lean"&gt;Lean guide&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>One triangle in the Newtonian N-body problem</title>
     <link>https://ananke.is/papers/one-triangle-in-the-newtonian-n-body-problem/</link>
     <guid isPermaLink="false">https://ananke.is/papers/one-triangle-in-the-newtonian-n-body-problem/</guid><pubDate>02 Jan 2027 00:00:00 GMT</pubDate>

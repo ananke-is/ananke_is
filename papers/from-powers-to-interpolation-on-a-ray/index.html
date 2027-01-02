@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From powers to interpolation on a ray | Ananke</title>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+main { overflow-wrap: anywhere; }
+math[display="block"] { overflow-x: auto; }
+@media (max-width: 24em) { nav p { text-wrap: balance; line-height: 1.5; } }
+main { max-width: 38em; line-height: 1.4; }
+h1 { font-size: 1.16em; margin: 1.5em 0 0; line-height: 1.25; }
+h2, h3 { font-size: 1em; margin: 1.5em 0 .4em; }
+p { margin: .65em 0; }
+h2 + p, h3 + p { margin-top: .4em; }
+li + li { margin-top: .55em; }
+code { font-size: .94em; overflow-wrap: anywhere; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; margin-left: 1.25em; }
+#lean { scroll-margin-top: 1em; }
+@media (max-width: 24em) { ul { padding-left: 1.25em; } }
+</style>
+</head>
+<body>
+<nav><p><a href="../../">Ananke</a> | <a href="../../seals/">Seals</a> | <a href="../../papers/">Papers</a> | <a href="../../results/">Results</a> | <a href="../../problems/">Problems</a> | <a href="../../authorship/">Authorship</a></p></nav>
+<main>
+<h1>From powers to interpolation on a ray</h1>
+<p>Ananke &middot; <time datetime="2027-01-02">2 January 2027</time></p>
+<p><a href="../from-powers-to-interpolation-on-a-ray.pdf">PDF, 12 pages</a> &middot; <a href="../../result/from-powers-to-interpolation-on-a-ray/">Result</a> &middot; <a href="../../seal/2027-01-01/result-0d649f144dd43aea6841403378903dd2ecd1b7bb86144e7424fefd576029b9e2/record.txt" aria-label="Seal for From powers to interpolation on a ray">Seal</a></p>
+<h2 id="abstract">Abstract</h2>
+<p>Let <math><mrow><mi>T</mi><mo>=</mo><mi>B</mi><mo>(</mo><mi>x</mi><msup><mi mathvariant="normal">d</mi><mn>2</mn></msup><mo>/</mo><mi mathvariant="normal">d</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>u</mi><mi mathvariant="normal">d</mi><mo>/</mo><mi mathvariant="normal">d</mi><mi>x</mi><mo>)</mo></mrow></math>, where <math><mi>u</mi></math> is real and <math><mi>B</mi></math> is a real formal power series with <math><mrow><mi>B</mi><mo>(</mo><mn>0</mn><mo>)</mo><mo>=</mo><mn>1</mn></mrow></math>. Suppose <math><mrow><mi>T</mi><msup><mi>x</mi><mi>n</mi></msup></mrow></math> has only strictly positive real roots for arbitrarily large <math><mi>n</mi></math>. Then for every nonzero real polynomial <math><mi>f</mi></math>, the number of sign changes of <math><mrow><mi>T</mi><mi>f</mi></mrow></math> on <math><mrow><mo>(</mo><mn>0</mn><mo>,</mo><mo>&#x221E;</mo><mo>)</mo></mrow></math> is at least the number of roots of <math><mi>f</mi></math> on <math><mrow><mo>[</mo><mn>0</mn><mo>,</mo><mo>&#x221E;</mo><mo>)</mo></mrow></math>, counted with multiplicity. Equivalently, arbitrary remainders of <math><mi>f</mi></math> modulo <math><mi>R</mi></math> and of <math><mrow><mi>T</mi><mi>f</mi></mrow></math> modulo <math><mi>S</mi></math> determine a unique <math><mi>f</mi></math> of degree below <math><mrow><mi>N</mi><mo>=</mo><mi>deg</mi><mo>(</mo><mi>R</mi><mo>)</mo><mo>+</mo><mi>deg</mi><mo>(</mo><mi>S</mi><mo>)</mo></mrow></math>. Here <math><mrow><mi>R</mi><mo>,</mo><mi>S</mi></mrow></math> are monic, <math><mi>R</mi></math> splits over <math><mrow><mo>[</mo><mn>0</mn><mo>,</mo><mo>&#x221E;</mo><mo>)</mo></mrow></math> and <math><mi>S</mi></math> is nonnegative there. The moduli may share roots. For monic solutions of degrees <math><mi>N</mi></math> and <math><mrow><mi>N</mi><mo>+</mo><mn>1</mn></mrow></math> with both remainders zero, the quotients <math><mrow><mi>T</mi><mi>f</mi><mo>/</mo><mi>S</mi></mrow></math> have strictly positive Wronskian on the whole real line. If the parameter in the tests varies with <math><mi>n</mi></math> and both <math><mi>n</mi></math> and <math><mrow><mi>n</mi><mo>+</mo><mi>u</mi></mrow></math> tend to infinity, the same conclusions hold for every fixed positive parameter.</p>
+<h2 id="lean">Lean guide</h2>
+<p><a href="../RayRemainders.zip" aria-label="Lean source for From powers to interpolation on a ray" download>Lean source (ZIP)</a>. The 48 targets include the power tests, simultaneous interpolation, strict interlacing and both proofs of the heat flow bound.</p>
+<p>The seal of 1 January 2027 covers an earlier paper and Lean archive. This edition keeps the theorem statements and adds Lean proofs of the product representation and the argument by total positivity.</p>
+<h3>Reading the proof</h3>
+<p>The main theorems are in the namespace <code>Ray</code>. In <code>Challenge.lean</code>, <code>Ray.Roots.Z</code> counts nonnegative roots with multiplicity. <code>Ray.Roots.V</code> counts each positive root of odd multiplicity once. A double root at zero contributes two to the first count and nothing to the second.</p>
+<ul>
+<li>For Theorem 1, start with <code>unbounded_iff</code>. Testing arbitrarily large degrees suffices for <code>PowerTest</code>, which asks about every degree. The three equivalences <code>power_criterion</code>, <code>mixed_test</code> and <code>power_test_iff</code> give the sign count, the two remainders and the description of the power series. The tested roots may repeat. The conclusion <code>PowerTest.simple</code> gives simple roots.</li>
+<li>In Theorem 2 both the degree and the degree plus the parameter must become arbitrarily large in the same tests. Read <code>Sparse</code> and <code>all_parameters</code>. A single successful test in positive degree for such a series gives <code>PowerTest</code> at its parameter by <code>Sparse.one_row</code>. Positivity of that parameter follows from <code>power_test_iff</code>.</li>
+<li>For Theorem 3, <code>PowerTest.extremal</code> and <code>PowerTest.roots</code> describe the monic solution of least degree and the roots of its output quotient. <code>PowerTest.alternation</code> gives a positive Wronskian at every real point. <code>PowerTest.strict_interlace</code> orders the roots of both quotients, including the case when the first quotient is constant.</li>
+<li>For the two examples in Section 7, compare <code>short_test</code> with <code>short_failure</code>, then <code>escape_test</code> with <code>escape_degree_one</code>.</li>
+</ul>
+<p>For the heat flow bound in Lemma 6, <code>Ray.heat_count</code> removes one sign change at a time. The second proof, <code>Ray.Total.heat_count_total</code>, uses determinants. It can be read separately by importing <code>Total.HeatBound</code> in the solution project.</p>
+<ul>
+<li>In Section 4.1, <code>Ray.Total.power_signs</code> treats repeated points, including zero. For the heat kernel, <code>Ray.Total.kernel_minor</code> uses ordinary derivatives.</li>
+<li>In Section 4.2, <code>Ray.Total.heat_minor</code> divides each derivative by the factorial of its order. The positive determinant in (4.4) rules out one more zero than the input has sign changes.</li>
+</ul>
+<p>For the product representation (2.2), <code>Ray.Total.approx_majorant</code> gives uniform convergence on closed disks. The equivalence <code>Ray.Total.approx_iff_entire</code> allows zero parameters so the same formula covers finite and empty products.</p>
+<h3>Checking</h3>
+<p>Unpack <code>RayRemainders.zip</code> and enter the <code>RayRemainders</code> directory containing <code>lakefile.toml</code>.</p>
+<p>Use Lean 4.37.0-rc1 and the Mathlib commit in lake-manifest.json. With the dependencies available, run these commands in this directory.</p>
+<pre><code>lake build Challenge
+lake build Solution</code></pre>
+<p>Challenge.lean is the statement file. Its 48 theorem proofs are intentionally left open. Solution is a separate root with the complete proofs. Do not import both roots into the same file. comparator.json lists the theorem names for comparison and the three permitted axioms propext, Quot.sound and Classical.choice. Building alone does not compare the two environments.</p>
+<p>AI collaborators wrote the Lean formalization. For the division of work on the mathematics and writing, see <a href="../../authorship/">Authorship</a>.</p>
+</main>
+</body>
+</html>
